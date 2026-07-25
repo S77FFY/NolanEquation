@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Nolan Equation \u2014 Memento to The Odyssey</title>
+<meta name="description" content="A timeline of Christopher Nolan's repertory company, from Memento (2000) to The Odyssey (2026).">
+<style>
+:root{
+  --base:#0E1013; --strip:#161A20; --perf:#272D36; --edge:#39414D;
+  --fwd:#5FD3E8;        /* forward time  */
+  --inv:#F2A33C;        /* inverted time */
+  --out:#E8508D;        /* threads leaving the Nolan world */
+  --ink:#E9E6DF; --mute:#8D939C;
+  --disp:'Avenir Next Condensed','HelveticaNeue-CondensedBold','Arial Narrow',system-ui,sans-serif;
+  --body:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--base);color:var(--ink);font-family:var(--body);
+  line-height:1.55;overflow-x:hidden;
+  background-image:radial-gradient(ellipse at 50% -10%,rgba(95,211,232,.10),transparent 60%);}
+.wrap{max-width:940px;margin:0 auto;padding:0 16px}
+a{color:var(--fwd)}
+
+/* ---------- masthead ---------- */
+header{padding:38px 0 20px}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.34em;color:var(--mute);
+  text-transform:uppercase;margin:0 0 14px}
+h1{font-family:var(--disp);font-weight:800;text-transform:uppercase;letter-spacing:-.02em;
+  font-size:clamp(44px,13vw,104px);line-height:.86;margin:0}
+h1 em{font-style:normal;display:block;color:transparent;
+  background:linear-gradient(180deg,#FFF4DE,var(--inv) 58%,#8A4A11);-webkit-background-clip:text;background-clip:text}
+.sub{font-family:var(--disp);text-transform:uppercase;letter-spacing:.05em;font-size:clamp(15px,3.6vw,21px);
+  color:var(--ink);margin:16px 0 0;max-width:34ch}
+.stats{display:flex;flex-wrap:wrap;gap:22px;margin:22px 0 0;font-family:var(--mono);font-size:12px;color:var(--mute)}
+.stats b{display:block;font-size:26px;color:var(--ink);font-weight:600;letter-spacing:-.02em}
+
+/* ---------- controls ---------- */
+.controls{position:sticky;top:0;z-index:40;background:rgba(14,16,19,.93);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--edge);margin-top:26px}
+.ctop{display:flex;align-items:center;gap:10px;padding:10px 16px;max-width:940px;margin:0 auto}
+.legend{font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--mute);text-transform:uppercase;
+  margin-right:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.btn{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;
+  border:1px solid var(--edge);border-radius:999px;padding:9px 14px;min-height:44px;
+  display:inline-flex;align-items:center;gap:7px;color:var(--mute);transition:.18s}
+.btn:hover,.btn:focus-visible{border-color:var(--fwd);color:var(--ink)}
+.btn[aria-pressed=true]{border-color:var(--inv);color:var(--inv);
+  box-shadow:inset 0 0 0 1px rgba(242,163,60,.35)}
+.btn .arrow{transition:transform .5s cubic-bezier(.6,0,.2,1)}
+body.inverted .btn .arrow{transform:scaleX(-1)}
+
+/* actor rail */
+.rail{display:flex;gap:8px;overflow-x:auto;padding:4px 16px 12px;scroll-snap-type:x proximity;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.chip{scroll-snap-align:start;flex:0 0 auto;display:flex;align-items:center;gap:8px;
+  border:1px solid var(--edge);border-radius:999px;padding:6px 13px 6px 7px;min-height:44px;
+  white-space:nowrap;font-size:13px;color:var(--mute);transition:.18s;background:#12151A}
+.chip .hd{width:22px;height:22px;flex:0 0 auto}
+.chip:hover,.chip:focus-visible{color:var(--ink)}
+.chip[aria-pressed=true]{color:#0E1013;font-weight:600}
+.chip .ct{font-family:var(--mono);font-size:10px;opacity:.65}
+
+/* ---------- the strip ---------- */
+.timeline{position:relative;display:flex;flex-direction:column;padding:34px 0 90px}
+body.inverted .timeline{flex-direction:column-reverse}
+.timeline::before{content:"";position:absolute;left:26px;top:0;bottom:0;width:34px;
+  background:var(--strip);border-left:1px solid var(--edge);border-right:1px solid var(--edge)}
+.timeline::after{content:"";position:absolute;left:26px;top:0;bottom:0;width:34px;
+  background-image:radial-gradient(circle,var(--perf) 45%,transparent 46%);
+  background-size:34px 30px;background-position:center 8px;opacity:.95}
+#beam{position:absolute;left:38px;width:10px;border-radius:6px;opacity:0;
+  transition:top .45s cubic-bezier(.5,0,.2,1),height .45s cubic-bezier(.5,0,.2,1),opacity .3s;
+  pointer-events:none;z-index:2}
+
+.frame{position:relative;margin:0 0 18px 78px;transition:opacity .3s,filter .3s}
+.frame::before{content:"";position:absolute;left:-52px;top:34px;width:44px;height:1px;background:var(--edge)}
+.frame::after{content:"";position:absolute;left:-56px;top:29px;width:11px;height:11px;border-radius:50%;
+  background:var(--base);border:2px solid var(--edge);transition:.25s}
+.card{background:#13161B;border:1px solid var(--edge);border-radius:3px;padding:16px 16px 14px;
+  transition:border-color .25s,transform .25s}
+.frame.out .card{border-style:dashed;background:#111318;margin-left:26px}
+.frame.out::before{width:70px;left:-52px;border-top:1px dashed var(--edge);background:none;height:0}
+.frame.moon .card{border-color:#4A4258;background:#121016;padding:12px 14px 11px}
+.frame.moon::before{border-top-style:dotted}
+.frame.moon h2{font-size:clamp(16px,4vw,21px);color:#CFC8DA}
+.frame.moon .blurb{font-size:13.5px;color:#A9AEB6}
+.frame.moon .meta .yr{color:#B08BD6}
+
+.meta{display:flex;align-items:baseline;gap:10px;font-family:var(--mono);font-size:11px;
+  letter-spacing:.14em;color:var(--mute);text-transform:uppercase}
+.meta .yr{color:var(--fwd);font-size:14px;letter-spacing:.06em}
+.frame.out .meta .yr{color:var(--out)}
+h2{font-family:var(--disp);text-transform:uppercase;font-weight:800;letter-spacing:-.01em;
+  font-size:clamp(24px,6.4vw,38px);line-height:1;margin:6px 0 0}
+.frame.out h2{font-size:clamp(19px,4.8vw,26px);color:#D6D2CA}
+.blurb{margin:10px 0 0;font-size:15px;color:#BEC3CA;max-width:56ch}
+.writer{display:inline-flex;align-items:center;gap:8px;margin-top:12px;padding:5px 11px;
+  border:1px solid #4A4438;border-radius:2px;font-family:var(--mono);font-size:10px;
+  letter-spacing:.14em;text-transform:uppercase;color:#D9C79A;background:rgba(217,199,154,.06)}
+
+.ring{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.ring .p{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--edge);
+  border-radius:999px;padding:4px 10px 4px 5px;font-size:12.5px;color:#C9CDD4;
+  min-height:32px;transition:.18s;background:#15181E}
+.ring .p .hd{width:18px;height:18px}
+.ring .p .role{font-family:var(--mono);font-size:9.5px;opacity:.6;letter-spacing:.06em}
+.ring .p[aria-pressed=true]{color:#0E1013;font-weight:600}
+.ring .p:hover,.ring .p:focus-visible{color:var(--ink)}
+.sealed{margin:14px 0 0;font-family:var(--mono);font-size:11px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--mute);border-left:2px solid var(--edge);padding-left:11px}
+.tier{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--mute);margin:14px 0 -4px;display:block}
+
+/* threading state */
+body.threading .frame{opacity:.22;filter:saturate(.25)}
+body.threading .frame.lit{opacity:1;filter:none}
+body.threading .frame.lit .card{transform:translateX(3px)}
+.frame.lit::after{border-color:currentColor;background:currentColor;
+  box-shadow:0 0 0 5px rgba(255,255,255,.06)}
+
+footer{border-top:1px solid var(--edge);padding:26px 0 60px;color:var(--mute);font-size:13px}
+footer p{max-width:62ch}
+.foot-mono{font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase}
+:focus-visible{outline:2px solid var(--fwd);outline-offset:3px;border-radius:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media (max-width:520px){
+  .frame{margin-left:66px}
+  .frame::before{left:-44px;width:36px}
+  .frame::after{left:-48px}
+  .frame.out .card{margin-left:14px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="head" viewBox="0 0 24 24">
+<path d="M12 3.2c2.6 0 4.6 2.1 4.6 4.7S14.6 12.6 12 12.6 7.4 10.5 7.4 7.9 9.4 3.2 12 3.2z"/>
+<path d="M2.9 22.6c0-4.7 4.1-7.7 9.1-7.7s9.1 3 9.1 7.7z"/></symbol></svg>
+
+<div class="wrap">
+<header>
+  <p class="eyebrow">A repertory company, 2000&ndash;2026</p>
+  <h1>The Nolan<em>Equation</em></h1>
+  <p class="sub">Twelve films, twenty-three actors who came back, and every thread that leaves the Nolan world and returns to it.</p>
+  <div class="stats">
+    <div><b id="s-films">12</b>Nolan films</div>
+    <div><b id="s-rep">23</b>Repertory actors</div>
+    <div><b id="s-out">10</b>Outside titles</div>
+    <div><b id="s-moon">17</b>Marvel moons</div>
+    <div><b>26</b>Years</div>
+  </div>
+</header>
+</div>
+
+<div class="controls">
+  <div class="ctop">
+    <span class="legend" id="legend">Tap an actor to follow their thread</span>
+    <button class="btn" id="clear" hidden>Clear</button>
+    <button class="btn" id="invert" aria-pressed="false"><span class="arrow">&#8594;</span> Invert</button>
+  </div>
+  <div class="rail" id="rail" role="group" aria-label="Repertory actors"></div>
+</div>
+
+<div class="wrap">
+  <div class="timeline" id="timeline"><div id="beam"></div></div>
+</div>
+
+<div class="wrap"><footer>
+  <p class="foot-mono">Notes</p>
+  <p>Repertory means two or more Nolan films. Bridge actors have exactly one, and carry a thread out to something else. Connectors have no Nolan film at all &mdash; they are the people who stitch the outer titles to each other. Marvel titles appear as individual moons at their own release dates, each naming the character that carries the thread.</p>
+  <p>Silhouettes stand in for faces; no photography is reproduced here.</p>
+  <p class="foot-mono" style="margin-top:22px">Nolanverse v2.0.0</p>
+</footer></div>
+
+<script>
+const DATA = {"films":[{"id":"memento","title":"MEMENTO","year":"2000","dir":"Nolan","nolan":true,"moon":false,"emblem":"polaroid","cast":["holden"],"blurb":"Jonathan Nolan’s short story, filmed backwards. Larry Holden plays Jimmy Grantz here and Carl Finch in Batman Begins five years later — the repertory starts with a bit part.","roles":{},"writer":"Short story ‘Memento Mori’"},{"id":"insomnia","title":"INSOMNIA","year":"2002","dir":"Nolan","nolan":true,"moon":false,"emblem":"sun","cast":[],"blurb":"The one closed loop. Pacino, Williams and Swank never appear in a Nolan film again, and nobody from this cast carries forward.","roles":{},"writer":""},{"id":"begins","title":"BATMAN BEGINS","year":"2005","dir":"Nolan","nolan":true,"moon":false,"emblem":"wing","cast":["caine","murphy","bale","oldman","freeman","neeson","watanabe","holden"],"blurb":"Caine, Murphy, Oldman, Freeman and Neeson all arrive at once. Eight of the next ten films draw from this call sheet.","roles":{},"writer":""},{"id":"prestige","title":"THE PRESTIGE","year":"2006","dir":"Nolan","nolan":true,"moon":false,"emblem":"coil","cast":["caine","bale","jackman","johansson"],"blurb":"Bale and Caine, one year before The Dark Knight. Two single-film actors carry the longest threads out: Jackman to Les Misérables, Johansson to the Avengers.","roles":{},"writer":"Co-writer"},{"id":"darkknight","title":"THE DARK KNIGHT","year":"2008","dir":"Nolan","nolan":true,"moon":false,"emblem":"wing","cast":["caine","murphy","bale","oldman","freeman","carbonell","dastmal"],"blurb":"Murphy returns for one scene. David Dastmalchian gets two minutes as Thomas Schiff — fifteen years later he is William Borden in Oppenheimer.","roles":{},"writer":"Story & screenplay"},{"id":"ironman","title":"IRON MAN","year":"2008","dir":"Marvel","nolan":false,"moon":true,"emblem":"shard","cast":["rdj"],"blurb":"Robert Downey Jr. as Tony Stark.","roles":{"rdj":"Tony Stark"},"writer":""},{"id":"inception","title":"INCEPTION","year":"2010","dir":"Nolan","nolan":true,"moon":false,"emblem":"top","cast":["caine","murphy","hardy","watanabe","jgl","cotillard","page"],"blurb":"Seven repertory actors in one cast, the densest ring on the board until Rises. Six of them reappear two years later.","roles":{},"writer":""},{"id":"poi","title":"PERSON OF INTEREST","year":"2011–16","dir":"J. Nolan","nolan":false,"moon":false,"emblem":"eye","cast":[],"blurb":"Jonathan Nolan’s first series, running while his brother shoots Rises and Interstellar.","roles":{},"writer":"Creator"},{"id":"thor","title":"THOR","year":"2011","dir":"Marvel","nolan":false,"moon":true,"emblem":"shard","cast":["hopkins","skarsgard"],"blurb":"Anthony Hopkins as Odin; Stellan Skarsgård as Erik Selvig.","roles":{"hopkins":"Odin","skarsgard":"Erik Selvig"},"writer":""},{"id":"rises","title":"THE DARK KNIGHT RISES","year":"2012","dir":"Nolan","nolan":true,"moon":false,"emblem":"wing","cast":["caine","murphy","bale","oldman","freeman","hardy","hathaway","neeson","jgl","cotillard","carbonell","modine","jstewart"],"blurb":"Thirteen repertory actors, the most crowded node in the whole map, and the last time Nolan shoots Gotham.","roles":{},"writer":"Story & screenplay"},{"id":"avengers1","title":"THE AVENGERS","year":"2012","dir":"Marvel","nolan":false,"moon":true,"emblem":"shard","cast":["johansson","rdj","skarsgard"],"blurb":"Scarlett Johansson as Black Widow; Robert Downey Jr. as Tony Stark; Stellan Skarsgård as Erik Selvig.","roles":{"johansson":"Black Widow","rdj":"Tony Stark","skarsgard":"Erik Selvig"},"writer":""},{"id":"lesmis","title":"LES MISÉRABLES","year":"2012","dir":"Hooper","nolan":false,"moon":false,"emblem":"barricade","cast":["hathaway","jackman","crowe"],"blurb":"Hathaway wins her Oscar the same year she plays Selina Kyle. Jackman brings the thread over from The Prestige.","roles":{},"writer":""},{"id":"peaky","title":"PEAKY BLINDERS","year":"2013–22","dir":"Knight","nolan":false,"moon":false,"emblem":"cap","cast":["murphy","hardy"],"blurb":"Murphy and Hardy in the same room for six series, off the Nolan payroll entirely.","roles":{},"writer":""},{"id":"interstellar","title":"INTERSTELLAR","year":"2014","dir":"Nolan","nolan":true,"moon":false,"emblem":"wormhole","cast":["caine","hathaway","damon","affleck","chastain"],"blurb":"Damon and Chastain are both stranded here, and both stranded again in The Martian the following year.","roles":{},"writer":"Co-writer — original draft was his"},{"id":"wintersoldier","title":"THE WINTER SOLDIER","year":"2014","dir":"Marvel","nolan":false,"moon":true,"emblem":"shard","cast":["sstan"],"blurb":"Sebastian Stan as Bucky Barnes.","roles":{"sstan":"Bucky Barnes"},"writer":""},{"id":"gotg","title":"GUARDIANS VOL. 1","year":"2014","dir":"Marvel","nolan":false,"moon":true,"emblem":"shard","cast":["bautista"],"blurb":"Dave Bautista as Drax.","roles":{"bautista":"Drax"},"writer":""},{"id":"martian","title":"THE MARTIAN","year":"2015","dir":"Scott","nolan":false,"moon":false,"emblem":"mars","cast":["damon","chastain","edharris","sstan","pena","ejiofor","glover"],"blurb":"Damon stranded again and Chastain commanding again, twelve months after Interstellar.","roles":{},"writer":""},{"id":"ultron","title":"AGE OF ULTRON","year":"2015","dir":"Marvel","nolan":false,"moon":true,"emblem":"shard","cast":["ataylorj"],"blurb":"Aaron Taylor-Johnson as Quicksilver.","roles":{"ataylorj":"Quicksilver"},"writer":""},{"id":"antman","title":"ANT-MAN","year":"2015","dir":"Marvel","nolan":false,"moon":true,"emblem":"shard","cast":["dastmal","pena"],"blurb":"David Dastmalchian as Kurt; Michael Peña as Luis.","roles":{"dastmal":"Kurt","pena":"Luis"},"writer":""},{"id":"westworld","title":"WESTWORLD","year":"2016–22","dir":"J. Nolan","nolan":false,"moon":false,"emblem":"host","cast":["adepo","jwright","edharris","tessa","hopkins","erwood","newton"],"blurb":"Jonathan Nolan co-creates it and directs the pilot. Jeffrey Wright and Ed Harris turn it into a junction — Wright out to The Batman, Harris back to The Martian.","roles":{},"writer":"Co-creator, wrote & directed the pilot"},{"id":"drstrange","title":"DOCTOR STRANGE","year":"2016","dir":"Marvel","nolan":false,"moon":true,"emblem":"shard","cast":["ejiofor","cumber"],"blurb":"Benedict Cumberbatch as Dr Strange; Chiwetel Ejiofor as Mordo.","roles":{"ejiofor":"Mordo","cumber":"Dr Strange"},"writer":""},{"id":"dunkirk","title":"DUNKIRK","year":"2017","dir":"Nolan","nolan":true,"moon":false,"emblem":"mole","cast":["caine","murphy","hardy","branagh"],"blurb":"Branagh’s first Nolan film. He had already directed Thor in 2011, which makes him the shortest path from this timeline to Marvel.","roles":{},"writer":""},{"id":"ragnarok","title":"THOR: RAGNAROK","year":"2017","dir":"Marvel","nolan":false,"moon":true,"emblem":"shard","cast":["damon","tessa","hopkins"],"blurb":"Matt Damon as Actor Loki; Tessa Thompson as Valkyrie; Anthony Hopkins as Odin.","roles":{"damon":"Actor Loki","tessa":"Valkyrie","hopkins":"Odin"},"writer":""},{"id":"gotg2","title":"GUARDIANS VOL. 2","year":"2017","dir":"Marvel","nolan":false,"moon":true,"emblem":"shard","cast":["debicki","bautista"],"blurb":"Elizabeth Debicki as Ayesha; Dave Bautista as Drax.","roles":{"debicki":"Ayesha","bautista":"Drax"},"writer":""},{"id":"spiderman","title":"SPIDER-MAN","year":"2017–21","dir":"Watts","nolan":false,"moon":false,"emblem":"web","cast":["zendaya","holland","glover","cumber","keaton"],"blurb":"Holland and Zendaya, both of whom Nolan later casts in The Odyssey.","roles":{},"writer":""},{"id":"punisher","title":"THE PUNISHER","year":"2017","dir":"Marvel","nolan":false,"moon":true,"emblem":"shard","cast":["bernthal"],"blurb":"Jon Bernthal as Frank Castle.","roles":{"bernthal":"Frank Castle"},"writer":""},{"id":"blackpanther","title":"BLACK PANTHER","year":"2018","dir":"Marvel","nolan":false,"moon":true,"emblem":"shard","cast":["nyongo","serkis"],"blurb":"Lupita Nyong’o as Nakia; Andy Serkis as Ulysses Klaue.","roles":{"nyongo":"Nakia","serkis":"Ulysses Klaue"},"writer":""},{"id":"infinitywar","title":"INFINITY WAR","year":"2018","dir":"Marvel","nolan":false,"moon":true,"emblem":"shard","cast":["holland","brolin","cumber"],"blurb":"Josh Brolin as Thanos; Tom Holland as Spider-Man; Benedict Cumberbatch as Dr Strange.","roles":{"holland":"Spider-Man","brolin":"Thanos","cumber":"Dr Strange"},"writer":""},{"id":"endgame","title":"ENDGAME","year":"2019","dir":"Marvel","nolan":false,"moon":true,"emblem":"shard","cast":["johansson"],"blurb":"Scarlett Johansson as Black Widow.","roles":{"johansson":"Black Widow"},"writer":""},{"id":"tenet","title":"TENET","year":"2020","dir":"Nolan","nolan":true,"moon":false,"emblem":"turnstile","cast":["caine","branagh","pattinson","himesh","ataylorj","debicki","jdw"],"blurb":"Pattinson walks off this film and into the cowl two years later. Branagh, Debicki and Taylor-Johnson each carry a thread outward.","roles":{},"writer":""},{"id":"dune","title":"DUNE I & II","year":"2021–24","dir":"Villeneuve","nolan":false,"moon":false,"emblem":"dune","cast":["dastmal","pugh","zendaya","brolin","bautista","skarsgard","isaac","chalamet"],"blurb":"Dastmalchian and Pugh appear in both this and Oppenheimer. Zendaya appears in both this and The Odyssey.","roles":{},"writer":""},{"id":"blackwidow","title":"BLACK WIDOW","year":"2021","dir":"Marvel","nolan":false,"moon":true,"emblem":"shard","cast":["pugh"],"blurb":"Florence Pugh as Yelena Belova.","roles":{"pugh":"Yelena Belova"},"writer":""},{"id":"batman22","title":"THE BATMAN","year":"2022","dir":"Reeves","nolan":false,"moon":false,"emblem":"wing","cast":["pattinson","jwright","serkis","farrell","kravitz"],"blurb":"Pattinson takes the cowl two years after Tenet, with Jeffrey Wright bringing Westworld along behind him.","roles":{},"writer":""},{"id":"moonknight","title":"MOON KNIGHT","year":"2022","dir":"Marvel","nolan":false,"moon":true,"emblem":"shard","cast":["isaac"],"blurb":"Oscar Isaac as Marc Spector.","roles":{"isaac":"Marc Spector"},"writer":""},{"id":"loveandthunder","title":"LOVE AND THUNDER","year":"2022","dir":"Marvel","nolan":false,"moon":true,"emblem":"shard","cast":["bale","crowe"],"blurb":"Christian Bale as Gorr; Russell Crowe as Zeus.","roles":{"bale":"Gorr","crowe":"Zeus"},"writer":""},{"id":"oppenheimer","title":"OPPENHEIMER","year":"2023","dir":"Nolan","nolan":true,"moon":false,"emblem":"atom","cast":["murphy","oldman","dastmal","affleck","modine","safdie","pugh","rdj"],"blurb":"Murphy’s sixth, Oldman’s fourth, and four repertory actors reunited from three different decades of Nolan films.","roles":{},"writer":""},{"id":"fallout","title":"FALLOUT","year":"2024","dir":"J. Nolan","nolan":false,"moon":false,"emblem":"vault","cast":[],"blurb":"Jonathan Nolan directing again, the year after Oppenheimer.","roles":{},"writer":"Co-creator & director"},{"id":"odyssey","title":"THE ODYSSEY","year":"2026","dir":"Nolan","nolan":true,"moon":false,"emblem":"prow","cast":["hathaway","page","damon","pattinson","himesh","safdie","jstewart","zendaya","holland","nyongo","bernthal","adepo","theron"],"blurb":"Every outer thread returns. Damon from The Martian, Hathaway from Les Misérables, Holland and Zendaya from Spider-Man, Pattinson from The Batman, Adepo from Westworld.","roles":{},"writer":""}],"actors":[{"id":"caine","name":"Michael Caine","tier":"rep","colour":"#F5A623","films":["begins","prestige","darkknight","inception","rises","interstellar","dunkirk","tenet"],"note":"Eight Nolan films — the constant","nolanCount":8},{"id":"murphy","name":"Cillian Murphy","tier":"rep","colour":"#3DDC84","films":["begins","darkknight","inception","rises","dunkirk","oppenheimer","peaky"],"note":"Scarecrow → Shelby → Oppenheimer","nolanCount":6},{"id":"bale","name":"Christian Bale","tier":"rep","colour":"#E8503A","films":["begins","prestige","darkknight","rises","loveandthunder"],"note":"Gorr in Thor: Love and Thunder","nolanCount":4},{"id":"oldman","name":"Gary Oldman","tier":"rep","colour":"#3E9BE9","films":["begins","darkknight","rises","oppenheimer"],"note":"Gordon → Truman","nolanCount":4},{"id":"freeman","name":"Morgan Freeman","tier":"rep","colour":"#A970E8","films":["begins","darkknight","rises"],"note":"","nolanCount":3},{"id":"hardy","name":"Tom Hardy","tier":"rep","colour":"#F2D024","films":["inception","rises","dunkirk","peaky"],"note":"Reunites with Murphy in Peaky Blinders","nolanCount":3},{"id":"hathaway","name":"Anne Hathaway","tier":"rep","colour":"#FF62B0","films":["lesmis","rises","interstellar","odyssey"],"note":"Fantine → Selina → Brand → Penelope","nolanCount":3},{"id":"neeson","name":"Liam Neeson","tier":"rep","colour":"#9AA6AD","films":["begins","rises"],"note":"","nolanCount":2},{"id":"watanabe","name":"Ken Watanabe","tier":"rep","colour":"#FF8A5B","films":["begins","inception"],"note":"","nolanCount":2},{"id":"jgl","name":"Joseph Gordon-Levitt","tier":"rep","colour":"#5BE3A6","films":["inception","rises"],"note":"","nolanCount":2},{"id":"cotillard","name":"Marion Cotillard","tier":"rep","colour":"#C2A3FF","films":["inception","rises"],"note":"","nolanCount":2},{"id":"page","name":"Elliot Page","tier":"rep","colour":"#22D3EE","films":["inception","odyssey"],"note":"Ariadne → The Odyssey","nolanCount":2},{"id":"damon","name":"Matt Damon","tier":"rep","colour":"#12C2B0","films":["interstellar","martian","ragnarok","odyssey"],"note":"Mann → Watney → Odysseus","nolanCount":2},{"id":"branagh","name":"Kenneth Branagh","tier":"rep","colour":"#EF7A22","films":["dunkirk","tenet"],"note":"Directed Thor in 2011","nolanCount":2},{"id":"pattinson","name":"Robert Pattinson","tier":"rep","colour":"#8C93FF","films":["tenet","batman22","odyssey"],"note":"Neil → Batman → The Odyssey","nolanCount":2},{"id":"himesh","name":"Himesh Patel","tier":"rep","colour":"#4FD3E0","films":["tenet","odyssey"],"note":"","nolanCount":2},{"id":"carbonell","name":"Nestor Carbonell","tier":"rep","colour":"#D98A80","films":["darkknight","rises"],"note":"","nolanCount":2},{"id":"dastmal","name":"David Dastmalchian","tier":"rep","colour":"#FFD166","films":["darkknight","antman","dune","oppenheimer"],"note":"Schiff → Kurt → Piter → Borden","nolanCount":2},{"id":"affleck","name":"Casey Affleck","tier":"rep","colour":"#9BE35B","films":["interstellar","oppenheimer"],"note":"","nolanCount":2},{"id":"modine","name":"Matthew Modine","tier":"rep","colour":"#F58CB0","films":["rises","oppenheimer"],"note":"","nolanCount":2},{"id":"safdie","name":"Benny Safdie","tier":"rep","colour":"#C7BE58","films":["oppenheimer","odyssey"],"note":"","nolanCount":2},{"id":"jstewart","name":"Josh Stewart","tier":"rep","colour":"#7E92FF","films":["rises","odyssey"],"note":"","nolanCount":2},{"id":"holden","name":"Larry Holden","tier":"rep","colour":"#79B4DE","films":["memento","begins"],"note":"Jimmy Grantz → Carl Finch","nolanCount":2},{"id":"jackman","name":"Hugh Jackman","tier":"bridge","colour":"#E0A45C","films":["prestige","lesmis"],"note":"","nolanCount":1},{"id":"johansson","name":"Scarlett Johansson","tier":"bridge","colour":"#E05C7A","films":["prestige","avengers1","endgame"],"note":"","nolanCount":1},{"id":"chastain","name":"Jessica Chastain","tier":"bridge","colour":"#6FD3C2","films":["interstellar","martian"],"note":"","nolanCount":1},{"id":"pugh","name":"Florence Pugh","tier":"bridge","colour":"#F0A6D2","films":["blackwidow","oppenheimer","dune"],"note":"","nolanCount":1},{"id":"rdj","name":"Robert Downey Jr.","tier":"bridge","colour":"#D4574E","films":["ironman","avengers1","oppenheimer"],"note":"","nolanCount":1},{"id":"ataylorj","name":"Aaron Taylor-Johnson","tier":"bridge","colour":"#7FB069","films":["ultron","tenet"],"note":"","nolanCount":1},{"id":"debicki","name":"Elizabeth Debicki","tier":"bridge","colour":"#B0C4DE","films":["gotg2","tenet"],"note":"","nolanCount":1},{"id":"jdw","name":"John David Washington","tier":"bridge","colour":"#C9A227","films":["tenet"],"note":"","nolanCount":1},{"id":"zendaya","name":"Zendaya","tier":"bridge","colour":"#FF7A45","films":["odyssey","dune","spiderman"],"note":"","nolanCount":1},{"id":"holland","name":"Tom Holland","tier":"bridge","colour":"#5AA9E6","films":["infinitywar","spiderman","odyssey"],"note":"","nolanCount":1},{"id":"nyongo","name":"Lupita Nyong’o","tier":"bridge","colour":"#C77DFF","films":["blackpanther","odyssey"],"note":"","nolanCount":1},{"id":"bernthal","name":"Jon Bernthal","tier":"bridge","colour":"#8D8D8D","films":["punisher","odyssey"],"note":"","nolanCount":1},{"id":"adepo","name":"Jovan Adepo","tier":"bridge","colour":"#4EA8A0","films":["odyssey","westworld"],"note":"","nolanCount":1},{"id":"theron","name":"Charlize Theron","tier":"bridge","colour":"#DCC7A0","films":["odyssey"],"note":"","nolanCount":1},{"id":"jwright","name":"Jeffrey Wright","tier":"connector","colour":"#7DD3FC","films":["westworld","batman22"],"note":"","nolanCount":0},{"id":"edharris","name":"Ed Harris","tier":"connector","colour":"#A3B18A","films":["westworld","martian"],"note":"","nolanCount":0},{"id":"tessa","name":"Tessa Thompson","tier":"connector","colour":"#F4A261","films":["ragnarok","westworld"],"note":"","nolanCount":0},{"id":"hopkins","name":"Anthony Hopkins","tier":"connector","colour":"#BFA2DB","films":["thor","ragnarok","westworld"],"note":"","nolanCount":0},{"id":"serkis","name":"Andy Serkis","tier":"connector","colour":"#94A3B8","films":["blackpanther","batman22"],"note":"","nolanCount":0},{"id":"brolin","name":"Josh Brolin","tier":"connector","colour":"#8B5E3C","films":["infinitywar","dune"],"note":"","nolanCount":0},{"id":"bautista","name":"Dave Bautista","tier":"connector","colour":"#6B8E23","films":["gotg","gotg2","dune"],"note":"","nolanCount":0},{"id":"skarsgard","name":"Stellan Skarsgård","tier":"connector","colour":"#9FB8C8","films":["thor","avengers1","dune"],"note":"","nolanCount":0},{"id":"isaac","name":"Oscar Isaac","tier":"connector","colour":"#D9A05B","films":["dune","moonknight"],"note":"","nolanCount":0},{"id":"sstan","name":"Sebastian Stan","tier":"connector","colour":"#7C9EB2","films":["wintersoldier","martian"],"note":"","nolanCount":0},{"id":"pena","name":"Michael Peña","tier":"connector","colour":"#C98B6B","films":["antman","martian"],"note":"","nolanCount":0},{"id":"ejiofor","name":"Chiwetel Ejiofor","tier":"connector","colour":"#8FBF9F","films":["martian","drstrange"],"note":"","nolanCount":0},{"id":"glover","name":"Donald Glover","tier":"connector","colour":"#C4A484","films":["martian","spiderman"],"note":"","nolanCount":0},{"id":"crowe","name":"Russell Crowe","tier":"connector","colour":"#B08968","films":["lesmis","loveandthunder"],"note":"","nolanCount":0},{"id":"cumber","name":"Benedict Cumberbatch","tier":"connector","colour":"#9DB4C0","films":["drstrange","infinitywar","spiderman"],"note":"","nolanCount":0},{"id":"chalamet","name":"Timothée Chalamet","tier":"connector","colour":"#D8C3A5","films":["dune"],"note":"","nolanCount":0},{"id":"farrell","name":"Colin Farrell","tier":"connector","colour":"#A0A0B0","films":["batman22"],"note":"","nolanCount":0},{"id":"kravitz","name":"Zoë Kravitz","tier":"connector","colour":"#B7AFA3","films":["batman22"],"note":"","nolanCount":0},{"id":"keaton","name":"Michael Keaton","tier":"connector","colour":"#9C9C9C","films":["spiderman"],"note":"","nolanCount":0},{"id":"erwood","name":"Evan Rachel Wood","tier":"connector","colour":"#B9C6AE","films":["westworld"],"note":"","nolanCount":0},{"id":"newton","name":"Thandiwe Newton","tier":"connector","colour":"#C7A9A0","films":["westworld"],"note":"","nolanCount":0}]};
+const A = Object.fromEntries(DATA.actors.map(a => [a.id, a]));
+const TL = document.getElementById('timeline');
+const BEAM = document.getElementById('beam');
+const RAIL = document.getElementById('rail');
+const LEGEND = document.getElementById('legend');
+const CLEAR = document.getElementById('clear');
+let active = null;
+
+const esc = s => String(s).replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const head = c => `<svg class="hd" fill="${c}" aria-hidden="true"><use href="#head"/></svg>`;
+
+document.getElementById('s-films').textContent = DATA.films.filter(f => f.nolan).length;
+document.getElementById('s-rep').textContent = DATA.actors.filter(a => a.tier === 'rep').length;
+document.getElementById('s-out').textContent = DATA.films.filter(f => !f.nolan && !f.moon).length;
+document.getElementById('s-moon').textContent = DATA.films.filter(f => f.moon).length;
+
+/* ---- actor rail: repertory first, then bridges ---- */
+const railList = DATA.actors
+  .filter(a => a.tier !== 'connector')
+  .sort((x, y) => y.nolanCount - x.nolanCount || x.name.localeCompare(y.name));
+RAIL.innerHTML = railList.map(a => `
+  <button class="chip" data-actor="${a.id}" aria-pressed="false"
+    title="${esc(a.name)} &mdash; ${a.nolanCount} Nolan film${a.nolanCount === 1 ? '' : 's'}">
+    ${head(a.colour)}<span>${esc(a.name)}</span><span class="ct">${a.nolanCount}</span>
+  </button>`).join('');
+
+/* ---- frames ---- */
+const TIERLABEL = { rep: 'Repertory', bridge: 'Bridge', connector: 'Connector' };
+const SEALED = {
+  insomnia: 'No cast thread in and none out. The only sealed film in the sequence.',
+  poi: 'Connected by the writing, not the casting.',
+  fallout: 'Connected by the writing, not the casting.'
+};
+function castRow(film) {
+  if (!film.cast.length) return `<p class="sealed">${esc(SEALED[film.id] || 'No shared cast.')}</p>`;
+  const groups = ['rep', 'bridge', 'connector'];
+  return groups.map(t => {
+    const list = film.cast.map(id => A[id]).filter(a => a.tier === t);
+    if (!list.length) return '';
+    return `<span class="tier">${TIERLABEL[t]}</span><div class="ring">` + list.map(a => {
+      const r = film.roles && film.roles[a.id];
+      const role = r ? `<span class="role">${esc(r)}</span>` : '';
+      return `<button class="p" data-actor="${a.id}" aria-pressed="false">${head(a.colour)}<span>${esc(a.name)}</span>${role}</button>`;
+    }).join('') + `</div>`;
+  }).join('');
+}
+
+TL.insertAdjacentHTML('beforeend', DATA.films.map(f => `
+  <article class="frame${f.nolan ? '' : ' out'}${f.moon ? ' moon' : ''}" id="f-${f.id}" data-film="${f.id}">
+    <div class="card">
+      <div class="meta"><span class="yr">${esc(f.year)}</span><span>${esc(f.dir)}</span>${f.nolan ? '' : `<span>&mdash; ${f.moon ? 'Marvel moon' : 'outside the spine'}</span>`}</div>
+      <h2>${esc(f.title)}</h2>
+      <p class="blurb">${esc(f.blurb)}</p>
+      ${f.writer ? `<div class="writer">Jonathan Nolan &mdash; ${esc(f.writer)}</div>` : ''}
+      ${castRow(f)}
+    </div>
+  </article>`).join(''));
+
+/* ---- threading ---- */
+function setActor(id) {
+  active = (active === id) ? null : id;
+  const a = active ? A[active] : null;
+  document.body.classList.toggle('threading', !!a);
+  CLEAR.hidden = !a;
+
+  document.querySelectorAll('[data-actor]').forEach(b =>
+    b.setAttribute('aria-pressed', String(!!a && b.dataset.actor === active)));
+  document.querySelectorAll('.chip[aria-pressed=true],.p[aria-pressed=true]')
+    .forEach(b => { b.style.background = a.colour; b.style.borderColor = a.colour; });
+  document.querySelectorAll('.chip[aria-pressed=false],.p[aria-pressed=false]')
+    .forEach(b => { b.style.background = ''; b.style.borderColor = ''; });
+
+  const lit = [];
+  document.querySelectorAll('.frame').forEach(fr => {
+    const on = !!a && a.films.includes(fr.dataset.film);
+    fr.classList.toggle('lit', on);
+    fr.style.color = on ? a.colour : '';
+    if (on) lit.push(fr);
+  });
+
+  if (!a) { BEAM.style.opacity = 0; LEGEND.textContent = 'Tap an actor to follow their thread'; return; }
+  LEGEND.textContent = `${a.name} \u2014 ${a.nolanCount} Nolan film${a.nolanCount === 1 ? '' : 's'}` + (a.note ? ` \u2014 ${a.note}` : '');
+  const tops = lit.map(f => f.offsetTop), bots = lit.map(f => f.offsetTop + f.offsetHeight);
+  const t = Math.min(...tops) + 24, b = Math.max(...bots) - 24;
+  BEAM.style.background = `linear-gradient(180deg,transparent,${a.colour} 12%,${a.colour} 88%,transparent)`;
+  BEAM.style.top = t + 'px';
+  BEAM.style.height = Math.max(0, b - t) + 'px';
+  BEAM.style.opacity = .85;
+}
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-actor]');
+  if (b) setActor(b.dataset.actor);
+});
+CLEAR.addEventListener('click', () => setActor(active));
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && active) setActor(active); });
+
+const INV = document.getElementById('invert');
+INV.addEventListener('click', () => {
+  const on = INV.getAttribute('aria-pressed') === 'true';
+  INV.setAttribute('aria-pressed', String(!on));
+  document.body.classList.toggle('inverted', !on);
+  INV.lastChild.textContent = on ? ' Invert' : ' Forward';
+  requestAnimationFrame(() => { if (active) { const k = active; active = null; setActor(k); } });
+});
+addEventListener('resize', () => { if (active) { const k = active; active = null; setActor(k); } });
+</script>
+</body>
+</html>

@@ -1,0 +1,743 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4060 3200" width="4060" height="3200" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<defs>
+<symbol id="head" viewBox="0 0 24 24">
+  <path d="M12 3.2c2.6 0 4.6 2.1 4.6 4.7S14.6 12.6 12 12.6 7.4 10.5 7.4 7.9 9.4 3.2 12 3.2z"/>
+  <path d="M2.9 22.6c0-4.7 4.1-7.7 9.1-7.7s9.1 3 9.1 7.7z"/>
+</symbol>
+<linearGradient id="titleg" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FFF3D6"/><stop offset="0.55" stop-color="#E8A33D"/><stop offset="1" stop-color="#8E4A12"/>
+</linearGradient>
+</defs>
+<rect width="4060" height="3200" fill="#3A3A34"/>
+<rect x="342" y="560" width="236" height="2300" rx="118" fill="#0B0B0B"/>
+<text x="460" y="656" fill="#FFFFFF" fill-opacity="0.13" font-size="76" font-weight="700" text-anchor="middle" letter-spacing="2">2000</text>
+<rect x="642" y="632" width="236" height="2168" rx="118" fill="#0B0B0B"/>
+<text x="760" y="728" fill="#FFFFFF" fill-opacity="0.13" font-size="76" font-weight="700" text-anchor="middle" letter-spacing="2">2002</text>
+<rect x="942" y="704" width="236" height="2156" rx="118" fill="#0B0B0B"/>
+<text x="1060" y="800" fill="#FFFFFF" fill-opacity="0.13" font-size="76" font-weight="700" text-anchor="middle" letter-spacing="2">2005</text>
+<rect x="1242" y="560" width="236" height="2240" rx="118" fill="#0B0B0B"/>
+<text x="1360" y="656" fill="#FFFFFF" fill-opacity="0.13" font-size="76" font-weight="700" text-anchor="middle" letter-spacing="2">2006</text>
+<rect x="1542" y="632" width="236" height="2228" rx="118" fill="#0B0B0B"/>
+<text x="1660" y="728" fill="#FFFFFF" fill-opacity="0.13" font-size="76" font-weight="700" text-anchor="middle" letter-spacing="2">2008</text>
+<rect x="1842" y="704" width="236" height="2096" rx="118" fill="#0B0B0B"/>
+<text x="1960" y="800" fill="#FFFFFF" fill-opacity="0.13" font-size="76" font-weight="700" text-anchor="middle" letter-spacing="2">2010</text>
+<rect x="2142" y="560" width="236" height="2300" rx="118" fill="#0B0B0B"/>
+<text x="2260" y="656" fill="#FFFFFF" fill-opacity="0.13" font-size="76" font-weight="700" text-anchor="middle" letter-spacing="2">2012</text>
+<rect x="2442" y="632" width="236" height="2168" rx="118" fill="#0B0B0B"/>
+<text x="2560" y="728" fill="#FFFFFF" fill-opacity="0.13" font-size="76" font-weight="700" text-anchor="middle" letter-spacing="2">2014</text>
+<rect x="2742" y="704" width="236" height="2156" rx="118" fill="#0B0B0B"/>
+<text x="2860" y="800" fill="#FFFFFF" fill-opacity="0.13" font-size="76" font-weight="700" text-anchor="middle" letter-spacing="2">2017</text>
+<rect x="3042" y="560" width="236" height="2240" rx="118" fill="#0B0B0B"/>
+<text x="3160" y="656" fill="#FFFFFF" fill-opacity="0.13" font-size="76" font-weight="700" text-anchor="middle" letter-spacing="2">2020</text>
+<rect x="3342" y="632" width="236" height="2228" rx="118" fill="#0B0B0B"/>
+<text x="3460" y="728" fill="#FFFFFF" fill-opacity="0.13" font-size="76" font-weight="700" text-anchor="middle" letter-spacing="2">2023</text>
+<rect x="3642" y="704" width="236" height="2096" rx="118" fill="#0B0B0B"/>
+<text x="3760" y="800" fill="#FFFFFF" fill-opacity="0.13" font-size="76" font-weight="700" text-anchor="middle" letter-spacing="2">2026</text>
+<rect x="1840.0" y="1150" width="2105.9999999999995" height="1710" rx="150" fill="#0B0B0B" fill-opacity="0.55"/>
+<path d="M1060.0 740.0 C1186.0 765.4 1234.0 765.4 1360.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M1360.0 740.0 C1486.0 765.4 1534.0 765.4 1660.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M1660.0 740.0 C1786.0 765.4 1834.0 765.4 1960.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M1960.0 740.0 C2086.0 765.4 2134.0 765.4 2260.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M2260.0 740.0 C2386.0 765.4 2434.0 765.4 2560.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M2560.0 740.0 C2686.0 765.4 2734.0 765.4 2860.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M2860.0 740.0 C2986.0 765.4 3034.0 765.4 3160.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M1060.0 740.0 C1312.0 718.0 1408.0 718.0 1660.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M1660.0 740.0 C1786.0 727.3 1834.0 727.3 1960.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M1960.0 740.0 C2086.0 727.3 2134.0 727.3 2260.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M2260.0 740.0 C2238.0 1144.8 2508.0 1215.2 2530.0 1620.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M2530.0 1620.0 C2508.0 1215.2 2838.0 1144.8 2860.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M2860.0 740.0 C3112.0 718.0 3208.0 718.0 3460.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M1060.0 740.0 C1186.0 765.4 1234.0 765.4 1360.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M1360.0 740.0 C1486.0 765.4 1534.0 765.4 1660.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M1660.0 740.0 C1912.0 784.0 2008.0 784.0 2260.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M2260.0 740.0 C2304.0 1441.5 3404.0 1563.5 3360.0 2265.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M1060.0 740.0 C1312.0 751.0 1408.0 751.0 1660.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M1660.0 740.0 C1912.0 751.0 2008.0 751.0 2260.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M2260.0 740.0 C2764.0 751.0 2956.0 751.0 3460.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M1060.0 740.0 C1312.0 751.0 1408.0 751.0 1660.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M1660.0 740.0 C1912.0 751.0 2008.0 751.0 2260.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M1960.0 740.0 C2086.0 746.3 2134.0 746.3 2260.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M2260.0 740.0 C2271.0 1144.8 2541.0 1215.2 2530.0 1620.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M2530.0 1620.0 C2541.0 1215.2 2871.0 1144.8 2860.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M2260.0 740.0 C2216.0 993.0 2231.0 1037.0 2275.0 1290.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M2275.0 1290.0 C2231.0 1037.0 2516.0 993.0 2560.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M2560.0 740.0 C3064.0 696.0 3256.0 696.0 3760.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M1060.0 740.0 C1564.0 696.0 1756.0 696.0 2260.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M1060.0 740.0 C1438.0 773.0 1582.0 773.0 1960.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M1960.0 740.0 C2086.0 727.3 2134.0 727.3 2260.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M1960.0 740.0 C2086.0 740.0 2134.0 740.0 2260.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M1960.0 740.0 C2716.0 784.0 3004.0 784.0 3760.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M2560.0 740.0 C2571.0 993.0 2736.0 1037.0 2725.0 1290.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M2725.0 1290.0 C2736.0 1738.5 2871.0 1816.5 2860.0 2265.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M2860.0 2265.0 C2871.0 1563.5 3771.0 1441.5 3760.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M2860.0 740.0 C2986.0 733.7 3034.0 733.7 3160.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M3160.0 740.0 C3138.0 993.0 3573.0 1037.0 3595.0 1290.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M3595.0 1290.0 C3573.0 1037.0 3738.0 993.0 3760.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M3160.0 740.0 C3412.0 784.0 3508.0 784.0 3760.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M1660.0 740.0 C1912.0 707.0 2008.0 707.0 2260.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M1660.0 740.0 C1660.0 1607.1 2660.0 1757.9 2660.0 2625.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M2660.0 2625.0 C2660.0 2162.7 3385.0 2082.3 3385.0 1620.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M3385.0 1620.0 C3385.0 1215.2 3460.0 1144.8 3460.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M2560.0 740.0 C2938.0 751.0 3082.0 751.0 3460.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M2260.0 740.0 C2764.0 762.0 2956.0 762.0 3460.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M3460.0 740.0 C3586.0 765.4 3634.0 765.4 3760.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M2260.0 740.0 C2890.0 718.0 3130.0 718.0 3760.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M460.0 740.0 C712.0 740.0 808.0 740.0 1060.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M1360.0 740.0 C1744.3 751.0 1890.7 1301.0 2275.0 1290.0" fill="none" stroke="#0B0B0B" stroke-width="13.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 14"/>
+<path d="M1360.0 740.0 C1393.0 1441.5 2293.0 1563.5 2260.0 2265.0" fill="none" stroke="#0B0B0B" stroke-width="13.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 14"/>
+<path d="M2260.0 2265.0 C2615.1 2298.0 2750.4 2658.0 3105.6 2625.0" fill="none" stroke="#0B0B0B" stroke-width="13.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 14"/>
+<path d="M2560.0 740.0 C2582.0 993.0 2747.0 1037.0 2725.0 1290.0" fill="none" stroke="#0B0B0B" stroke-width="13.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 14"/>
+<path d="M3260.0 2085.0 C3260.0 1871.1 3385.0 1833.9 3385.0 1620.0" fill="none" stroke="#0B0B0B" stroke-width="13.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 14"/>
+<path d="M3385.0 1620.0 C3385.0 1215.2 3460.0 1144.8 3460.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="13.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 14"/>
+<path d="M1660.0 2085.0 C1912.0 2096.0 2008.0 2276.0 2260.0 2265.0" fill="none" stroke="#0B0B0B" stroke-width="13.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 14"/>
+<path d="M2260.0 2265.0 C2271.0 1563.5 3471.0 1441.5 3460.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="13.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 14"/>
+<path d="M2660.0 2445.0 C2682.0 1660.7 3182.0 1524.3 3160.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="13.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 14"/>
+<path d="M2870.6 2625.0 C2870.6 1757.9 3160.0 1607.1 3160.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="13.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 14"/>
+<path d="M3160.0 1290.0 C3134.7 1441.8 3359.7 1468.2 3385.0 1620.0" fill="none" stroke="#0B0B0B" stroke-width="13.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 14"/>
+<path d="M3385.0 1620.0 C3352.0 1215.2 3727.0 1144.8 3760.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="13.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 14"/>
+<path d="M3095.0 2265.0 C3051.0 1816.5 3116.0 1738.5 3160.0 1290.0" fill="none" stroke="#0B0B0B" stroke-width="13.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 14"/>
+<path d="M3160.0 1290.0 C3412.0 1246.0 3508.0 696.0 3760.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="13.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 14"/>
+<path d="M3026.3 2085.0 C2982.3 1466.3 3716.0 1358.7 3760.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="13.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 14"/>
+<path d="M2905.4 2445.0 C2883.4 1660.7 3738.0 1524.3 3760.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="13.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 14"/>
+<path d="M2965.0 1620.0 C3298.9 1664.0 3426.1 784.0 3760.0 740.0" fill="none" stroke="#0B0B0B" stroke-width="13.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 14"/>
+<path d="M2965.0 1620.0 C3229.6 1598.0 3330.4 1268.0 3595.0 1290.0" fill="none" stroke="#0B0B0B" stroke-width="11.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 11"/>
+<path d="M2725.0 1290.0 C2725.0 1441.8 2965.0 1468.2 2965.0 1620.0" fill="none" stroke="#0B0B0B" stroke-width="11.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 11"/>
+<path d="M2860.0 2265.0 C2860.0 1968.3 2965.0 1916.7 2965.0 1620.0" fill="none" stroke="#0B0B0B" stroke-width="11.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 11"/>
+<path d="M2110.0 2085.0 C2425.0 2129.0 2545.0 2309.0 2860.0 2265.0" fill="none" stroke="#0B0B0B" stroke-width="11.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 11"/>
+<path d="M2860.0 2265.0 C2904.0 1968.3 3009.0 1916.7 2965.0 1620.0" fill="none" stroke="#0B0B0B" stroke-width="11.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 11"/>
+<path d="M3026.3 2085.0 C2982.3 1719.3 3551.0 1655.7 3595.0 1290.0" fill="none" stroke="#0B0B0B" stroke-width="11.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 11"/>
+<path d="M3095.0 2265.0 C3128.0 1968.3 3418.0 1916.7 3385.0 1620.0" fill="none" stroke="#0B0B0B" stroke-width="11.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 11"/>
+<path d="M2560.0 2085.0 C2582.0 2333.4 2892.6 2376.6 2870.6 2625.0" fill="none" stroke="#0B0B0B" stroke-width="11.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 11"/>
+<path d="M2870.6 2625.0 C2892.6 2162.7 3407.0 2082.3 3385.0 1620.0" fill="none" stroke="#0B0B0B" stroke-width="11.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 11"/>
+<path d="M2110.0 2085.0 C2129.8 2167.8 2279.8 2182.2 2260.0 2265.0" fill="none" stroke="#0B0B0B" stroke-width="11.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 11"/>
+<path d="M2260.0 2265.0 C2732.5 2309.0 2912.5 1664.0 3385.0 1620.0" fill="none" stroke="#0B0B0B" stroke-width="11.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 11"/>
+<path d="M3360.0 2625.0 C3316.0 2162.7 3341.0 2082.3 3385.0 1620.0" fill="none" stroke="#0B0B0B" stroke-width="11.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 11"/>
+<path d="M2560.0 2265.0 C2560.0 1816.5 2725.0 1738.5 2725.0 1290.0" fill="none" stroke="#0B0B0B" stroke-width="11.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 11"/>
+<path d="M2660.0 2625.0 C2682.0 2010.9 2747.0 1904.1 2725.0 1290.0" fill="none" stroke="#0B0B0B" stroke-width="11.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 11"/>
+<path d="M2725.0 1290.0 C2714.0 1655.7 2773.4 1719.3 2784.4 2085.0" fill="none" stroke="#0B0B0B" stroke-width="11.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 11"/>
+<path d="M2725.0 1290.0 C2907.7 1317.6 2977.3 1317.6 3160.0 1290.0" fill="none" stroke="#0B0B0B" stroke-width="11.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 11"/>
+<path d="M2275.0 1290.0 C2730.7 1290.0 2904.3 2265.0 3360.0 2265.0" fill="none" stroke="#0B0B0B" stroke-width="11.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 11"/>
+<path d="M2784.4 2085.0 C2914.8 2115.4 2964.5 2295.4 3095.0 2265.0" fill="none" stroke="#0B0B0B" stroke-width="11.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 11"/>
+<path d="M3095.0 2265.0 C3139.0 1816.5 3204.0 1738.5 3160.0 1290.0" fill="none" stroke="#0B0B0B" stroke-width="11.5" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="1 11"/>
+<path d="M460.0 714.0 C838.0 744.0 982.0 744.0 1360.0 714.0" fill="none" stroke="#0B0B0B" stroke-width="12" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="4 16"/>
+<path d="M1360.0 714.0 C1486.0 731.3 1534.0 731.3 1660.0 714.0" fill="none" stroke="#0B0B0B" stroke-width="12" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="4 16"/>
+<path d="M1660.0 714.0 C1690.0 1118.8 2065.0 1189.2 2035.0 1594.0" fill="none" stroke="#0B0B0B" stroke-width="12" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="4 16"/>
+<path d="M2035.0 1594.0 C2065.0 1189.2 2290.0 1118.8 2260.0 714.0" fill="none" stroke="#0B0B0B" stroke-width="12" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="4 16"/>
+<path d="M2260.0 714.0 C2386.0 731.3 2434.0 731.3 2560.0 714.0" fill="none" stroke="#0B0B0B" stroke-width="12" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="4 16"/>
+<path d="M2560.0 714.0 C2590.0 1118.8 2995.0 1189.2 2965.0 1594.0" fill="none" stroke="#0B0B0B" stroke-width="12" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="4 16"/>
+<path d="M2965.0 1594.0 C3298.9 1624.0 3426.1 1624.0 3760.0 1594.0" fill="none" stroke="#0B0B0B" stroke-width="12" stroke-linecap="round" stroke-opacity="0.85" stroke-dasharray="4 16"/>
+<path d="M1060.0 740.0 C1186.0 765.4 1234.0 765.4 1360.0 740.0" fill="none" stroke="#F5A623" stroke-width="13" stroke-linecap="round"/>
+<path d="M1360.0 740.0 C1486.0 765.4 1534.0 765.4 1660.0 740.0" fill="none" stroke="#F5A623" stroke-width="13" stroke-linecap="round"/>
+<path d="M1660.0 740.0 C1786.0 765.4 1834.0 765.4 1960.0 740.0" fill="none" stroke="#F5A623" stroke-width="13" stroke-linecap="round"/>
+<path d="M1960.0 740.0 C2086.0 765.4 2134.0 765.4 2260.0 740.0" fill="none" stroke="#F5A623" stroke-width="13" stroke-linecap="round"/>
+<path d="M2260.0 740.0 C2386.0 765.4 2434.0 765.4 2560.0 740.0" fill="none" stroke="#F5A623" stroke-width="13" stroke-linecap="round"/>
+<path d="M2560.0 740.0 C2686.0 765.4 2734.0 765.4 2860.0 740.0" fill="none" stroke="#F5A623" stroke-width="13" stroke-linecap="round"/>
+<path d="M2860.0 740.0 C2986.0 765.4 3034.0 765.4 3160.0 740.0" fill="none" stroke="#F5A623" stroke-width="13" stroke-linecap="round"/>
+<path d="M1060.0 740.0 C1312.0 718.0 1408.0 718.0 1660.0 740.0" fill="none" stroke="#3DDC84" stroke-width="13" stroke-linecap="round"/>
+<path d="M1660.0 740.0 C1786.0 727.3 1834.0 727.3 1960.0 740.0" fill="none" stroke="#3DDC84" stroke-width="13" stroke-linecap="round"/>
+<path d="M1960.0 740.0 C2086.0 727.3 2134.0 727.3 2260.0 740.0" fill="none" stroke="#3DDC84" stroke-width="13" stroke-linecap="round"/>
+<path d="M2260.0 740.0 C2238.0 1144.8 2508.0 1215.2 2530.0 1620.0" fill="none" stroke="#3DDC84" stroke-width="13" stroke-linecap="round"/>
+<path d="M2530.0 1620.0 C2508.0 1215.2 2838.0 1144.8 2860.0 740.0" fill="none" stroke="#3DDC84" stroke-width="13" stroke-linecap="round"/>
+<path d="M2860.0 740.0 C3112.0 718.0 3208.0 718.0 3460.0 740.0" fill="none" stroke="#3DDC84" stroke-width="13" stroke-linecap="round"/>
+<path d="M1060.0 740.0 C1186.0 765.4 1234.0 765.4 1360.0 740.0" fill="none" stroke="#E8503A" stroke-width="13" stroke-linecap="round"/>
+<path d="M1360.0 740.0 C1486.0 765.4 1534.0 765.4 1660.0 740.0" fill="none" stroke="#E8503A" stroke-width="13" stroke-linecap="round"/>
+<path d="M1660.0 740.0 C1912.0 784.0 2008.0 784.0 2260.0 740.0" fill="none" stroke="#E8503A" stroke-width="13" stroke-linecap="round"/>
+<path d="M2260.0 740.0 C2304.0 1441.5 3404.0 1563.5 3360.0 2265.0" fill="none" stroke="#E8503A" stroke-width="13" stroke-linecap="round"/>
+<path d="M1060.0 740.0 C1312.0 751.0 1408.0 751.0 1660.0 740.0" fill="none" stroke="#3E9BE9" stroke-width="13" stroke-linecap="round"/>
+<path d="M1660.0 740.0 C1912.0 751.0 2008.0 751.0 2260.0 740.0" fill="none" stroke="#3E9BE9" stroke-width="13" stroke-linecap="round"/>
+<path d="M2260.0 740.0 C2764.0 751.0 2956.0 751.0 3460.0 740.0" fill="none" stroke="#3E9BE9" stroke-width="13" stroke-linecap="round"/>
+<path d="M1060.0 740.0 C1312.0 751.0 1408.0 751.0 1660.0 740.0" fill="none" stroke="#A970E8" stroke-width="13" stroke-linecap="round"/>
+<path d="M1660.0 740.0 C1912.0 751.0 2008.0 751.0 2260.0 740.0" fill="none" stroke="#A970E8" stroke-width="13" stroke-linecap="round"/>
+<path d="M1960.0 740.0 C2086.0 746.3 2134.0 746.3 2260.0 740.0" fill="none" stroke="#F2D024" stroke-width="13" stroke-linecap="round"/>
+<path d="M2260.0 740.0 C2271.0 1144.8 2541.0 1215.2 2530.0 1620.0" fill="none" stroke="#F2D024" stroke-width="13" stroke-linecap="round"/>
+<path d="M2530.0 1620.0 C2541.0 1215.2 2871.0 1144.8 2860.0 740.0" fill="none" stroke="#F2D024" stroke-width="13" stroke-linecap="round"/>
+<path d="M2260.0 740.0 C2216.0 993.0 2231.0 1037.0 2275.0 1290.0" fill="none" stroke="#FF62B0" stroke-width="13" stroke-linecap="round"/>
+<path d="M2275.0 1290.0 C2231.0 1037.0 2516.0 993.0 2560.0 740.0" fill="none" stroke="#FF62B0" stroke-width="13" stroke-linecap="round"/>
+<path d="M2560.0 740.0 C3064.0 696.0 3256.0 696.0 3760.0 740.0" fill="none" stroke="#FF62B0" stroke-width="13" stroke-linecap="round"/>
+<path d="M1060.0 740.0 C1564.0 696.0 1756.0 696.0 2260.0 740.0" fill="none" stroke="#9AA6AD" stroke-width="13" stroke-linecap="round"/>
+<path d="M1060.0 740.0 C1438.0 773.0 1582.0 773.0 1960.0 740.0" fill="none" stroke="#FF8A5B" stroke-width="13" stroke-linecap="round"/>
+<path d="M1960.0 740.0 C2086.0 727.3 2134.0 727.3 2260.0 740.0" fill="none" stroke="#5BE3A6" stroke-width="13" stroke-linecap="round"/>
+<path d="M1960.0 740.0 C2086.0 740.0 2134.0 740.0 2260.0 740.0" fill="none" stroke="#C2A3FF" stroke-width="13" stroke-linecap="round"/>
+<path d="M1960.0 740.0 C2716.0 784.0 3004.0 784.0 3760.0 740.0" fill="none" stroke="#22D3EE" stroke-width="13" stroke-linecap="round"/>
+<path d="M2560.0 740.0 C2571.0 993.0 2736.0 1037.0 2725.0 1290.0" fill="none" stroke="#12C2B0" stroke-width="13" stroke-linecap="round"/>
+<path d="M2725.0 1290.0 C2736.0 1738.5 2871.0 1816.5 2860.0 2265.0" fill="none" stroke="#12C2B0" stroke-width="13" stroke-linecap="round"/>
+<path d="M2860.0 2265.0 C2871.0 1563.5 3771.0 1441.5 3760.0 740.0" fill="none" stroke="#12C2B0" stroke-width="13" stroke-linecap="round"/>
+<path d="M2860.0 740.0 C2986.0 733.7 3034.0 733.7 3160.0 740.0" fill="none" stroke="#EF7A22" stroke-width="13" stroke-linecap="round"/>
+<path d="M3160.0 740.0 C3138.0 993.0 3573.0 1037.0 3595.0 1290.0" fill="none" stroke="#8C93FF" stroke-width="13" stroke-linecap="round"/>
+<path d="M3595.0 1290.0 C3573.0 1037.0 3738.0 993.0 3760.0 740.0" fill="none" stroke="#8C93FF" stroke-width="13" stroke-linecap="round"/>
+<path d="M3160.0 740.0 C3412.0 784.0 3508.0 784.0 3760.0 740.0" fill="none" stroke="#4FD3E0" stroke-width="13" stroke-linecap="round"/>
+<path d="M1660.0 740.0 C1912.0 707.0 2008.0 707.0 2260.0 740.0" fill="none" stroke="#D98A80" stroke-width="13" stroke-linecap="round"/>
+<path d="M1660.0 740.0 C1660.0 1607.1 2660.0 1757.9 2660.0 2625.0" fill="none" stroke="#FFD166" stroke-width="13" stroke-linecap="round"/>
+<path d="M2660.0 2625.0 C2660.0 2162.7 3385.0 2082.3 3385.0 1620.0" fill="none" stroke="#FFD166" stroke-width="13" stroke-linecap="round"/>
+<path d="M3385.0 1620.0 C3385.0 1215.2 3460.0 1144.8 3460.0 740.0" fill="none" stroke="#FFD166" stroke-width="13" stroke-linecap="round"/>
+<path d="M2560.0 740.0 C2938.0 751.0 3082.0 751.0 3460.0 740.0" fill="none" stroke="#9BE35B" stroke-width="13" stroke-linecap="round"/>
+<path d="M2260.0 740.0 C2764.0 762.0 2956.0 762.0 3460.0 740.0" fill="none" stroke="#F58CB0" stroke-width="13" stroke-linecap="round"/>
+<path d="M3460.0 740.0 C3586.0 765.4 3634.0 765.4 3760.0 740.0" fill="none" stroke="#C7BE58" stroke-width="13" stroke-linecap="round"/>
+<path d="M2260.0 740.0 C2890.0 718.0 3130.0 718.0 3760.0 740.0" fill="none" stroke="#7E92FF" stroke-width="13" stroke-linecap="round"/>
+<path d="M460.0 740.0 C712.0 740.0 808.0 740.0 1060.0 740.0" fill="none" stroke="#79B4DE" stroke-width="13" stroke-linecap="round"/>
+<path d="M1360.0 740.0 C1744.3 751.0 1890.7 1301.0 2275.0 1290.0" fill="none" stroke="#E0A45C" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="1 14"/>
+<path d="M1360.0 740.0 C1393.0 1441.5 2293.0 1563.5 2260.0 2265.0" fill="none" stroke="#E05C7A" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="1 14"/>
+<path d="M2260.0 2265.0 C2615.1 2298.0 2750.4 2658.0 3105.6 2625.0" fill="none" stroke="#E05C7A" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="1 14"/>
+<path d="M2560.0 740.0 C2582.0 993.0 2747.0 1037.0 2725.0 1290.0" fill="none" stroke="#6FD3C2" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="1 14"/>
+<path d="M3260.0 2085.0 C3260.0 1871.1 3385.0 1833.9 3385.0 1620.0" fill="none" stroke="#F0A6D2" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="1 14"/>
+<path d="M3385.0 1620.0 C3385.0 1215.2 3460.0 1144.8 3460.0 740.0" fill="none" stroke="#F0A6D2" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="1 14"/>
+<path d="M1660.0 2085.0 C1912.0 2096.0 2008.0 2276.0 2260.0 2265.0" fill="none" stroke="#D4574E" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="1 14"/>
+<path d="M2260.0 2265.0 C2271.0 1563.5 3471.0 1441.5 3460.0 740.0" fill="none" stroke="#D4574E" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="1 14"/>
+<path d="M2660.0 2445.0 C2682.0 1660.7 3182.0 1524.3 3160.0 740.0" fill="none" stroke="#7FB069" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="1 14"/>
+<path d="M2870.6 2625.0 C2870.6 1757.9 3160.0 1607.1 3160.0 740.0" fill="none" stroke="#B0C4DE" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="1 14"/>
+<path d="M3160.0 1290.0 C3134.7 1441.8 3359.7 1468.2 3385.0 1620.0" fill="none" stroke="#FF7A45" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="1 14"/>
+<path d="M3385.0 1620.0 C3352.0 1215.2 3727.0 1144.8 3760.0 740.0" fill="none" stroke="#FF7A45" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="1 14"/>
+<path d="M3095.0 2265.0 C3051.0 1816.5 3116.0 1738.5 3160.0 1290.0" fill="none" stroke="#5AA9E6" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="1 14"/>
+<path d="M3160.0 1290.0 C3412.0 1246.0 3508.0 696.0 3760.0 740.0" fill="none" stroke="#5AA9E6" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="1 14"/>
+<path d="M3026.3 2085.0 C2982.3 1466.3 3716.0 1358.7 3760.0 740.0" fill="none" stroke="#C77DFF" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="1 14"/>
+<path d="M2905.4 2445.0 C2883.4 1660.7 3738.0 1524.3 3760.0 740.0" fill="none" stroke="#8D8D8D" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="1 14"/>
+<path d="M2965.0 1620.0 C3298.9 1664.0 3426.1 784.0 3760.0 740.0" fill="none" stroke="#4EA8A0" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="1 14"/>
+<path d="M2965.0 1620.0 C3229.6 1598.0 3330.4 1268.0 3595.0 1290.0" fill="none" stroke="#7DD3FC" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="1 11"/>
+<path d="M2725.0 1290.0 C2725.0 1441.8 2965.0 1468.2 2965.0 1620.0" fill="none" stroke="#A3B18A" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="1 11"/>
+<path d="M2860.0 2265.0 C2860.0 1968.3 2965.0 1916.7 2965.0 1620.0" fill="none" stroke="#F4A261" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="1 11"/>
+<path d="M2110.0 2085.0 C2425.0 2129.0 2545.0 2309.0 2860.0 2265.0" fill="none" stroke="#BFA2DB" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="1 11"/>
+<path d="M2860.0 2265.0 C2904.0 1968.3 3009.0 1916.7 2965.0 1620.0" fill="none" stroke="#BFA2DB" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="1 11"/>
+<path d="M3026.3 2085.0 C2982.3 1719.3 3551.0 1655.7 3595.0 1290.0" fill="none" stroke="#94A3B8" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="1 11"/>
+<path d="M3095.0 2265.0 C3128.0 1968.3 3418.0 1916.7 3385.0 1620.0" fill="none" stroke="#8B5E3C" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="1 11"/>
+<path d="M2560.0 2085.0 C2582.0 2333.4 2892.6 2376.6 2870.6 2625.0" fill="none" stroke="#6B8E23" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="1 11"/>
+<path d="M2870.6 2625.0 C2892.6 2162.7 3407.0 2082.3 3385.0 1620.0" fill="none" stroke="#6B8E23" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="1 11"/>
+<path d="M2110.0 2085.0 C2129.8 2167.8 2279.8 2182.2 2260.0 2265.0" fill="none" stroke="#9FB8C8" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="1 11"/>
+<path d="M2260.0 2265.0 C2732.5 2309.0 2912.5 1664.0 3385.0 1620.0" fill="none" stroke="#9FB8C8" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="1 11"/>
+<path d="M3360.0 2625.0 C3316.0 2162.7 3341.0 2082.3 3385.0 1620.0" fill="none" stroke="#D9A05B" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="1 11"/>
+<path d="M2560.0 2265.0 C2560.0 1816.5 2725.0 1738.5 2725.0 1290.0" fill="none" stroke="#7C9EB2" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="1 11"/>
+<path d="M2660.0 2625.0 C2682.0 2010.9 2747.0 1904.1 2725.0 1290.0" fill="none" stroke="#C98B6B" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="1 11"/>
+<path d="M2725.0 1290.0 C2714.0 1655.7 2773.4 1719.3 2784.4 2085.0" fill="none" stroke="#8FBF9F" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="1 11"/>
+<path d="M2725.0 1290.0 C2907.7 1317.6 2977.3 1317.6 3160.0 1290.0" fill="none" stroke="#C4A484" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="1 11"/>
+<path d="M2275.0 1290.0 C2730.7 1290.0 2904.3 2265.0 3360.0 2265.0" fill="none" stroke="#B08968" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="1 11"/>
+<path d="M2784.4 2085.0 C2914.8 2115.4 2964.5 2295.4 3095.0 2265.0" fill="none" stroke="#9DB4C0" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="1 11"/>
+<path d="M3095.0 2265.0 C3139.0 1816.5 3204.0 1738.5 3160.0 1290.0" fill="none" stroke="#9DB4C0" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="1 11"/>
+<path d="M460.0 714.0 C838.0 744.0 982.0 744.0 1360.0 714.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-dasharray="4 16"/>
+<path d="M1360.0 714.0 C1486.0 731.3 1534.0 731.3 1660.0 714.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-dasharray="4 16"/>
+<path d="M1660.0 714.0 C1690.0 1118.8 2065.0 1189.2 2035.0 1594.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-dasharray="4 16"/>
+<path d="M2035.0 1594.0 C2065.0 1189.2 2290.0 1118.8 2260.0 714.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-dasharray="4 16"/>
+<path d="M2260.0 714.0 C2386.0 731.3 2434.0 731.3 2560.0 714.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-dasharray="4 16"/>
+<path d="M2560.0 714.0 C2590.0 1118.8 2995.0 1189.2 2965.0 1594.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-dasharray="4 16"/>
+<path d="M2965.0 1594.0 C3298.9 1624.0 3426.1 1624.0 3760.0 1594.0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-dasharray="4 16"/>
+<path d="M1060.0 740.0 C2124.7 590.0 2530.3 1140.0 3595.0 1290.0" fill="none" stroke="#DDDDDD" stroke-width="3.5" stroke-dasharray="2 13" stroke-opacity="0.6"/>
+<path d="M2560.0 740.0 C2410.0 993.0 2575.0 1037.0 2725.0 1290.0" fill="none" stroke="#DDDDDD" stroke-width="3.5" stroke-dasharray="2 13" stroke-opacity="0.6"/>
+<path d="M2860.0 740.0 C2710.0 1358.7 1960.0 1466.3 2110.0 2085.0" fill="none" stroke="#DDDDDD" stroke-width="3.5" stroke-dasharray="2 13" stroke-opacity="0.6"/>
+<line x1="1540.0" y1="1988" x2="3640.0" y2="1988" stroke="#7E7A72" stroke-width="2"/>
+<rect x="1549.0" y="1943.6" width="576.4" height="30.0" rx="10" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="1560.0" y="1962.0" fill="#B9B5AC" font-size="20" text-anchor="start" font-weight="700">MARVEL — EACH FILM AT ITS OWN RELEASE DATE</text>
+<line x1="1660.0" y1="1979" x2="1660.0" y2="1997" stroke="#9A968E" stroke-width="2"/>
+<path d="M1660.0 1997.0 C1660.0 2077.0 1660.0 1981.0 1660.0 2061.0" fill="none" stroke="#8A867E" stroke-width="1.6" stroke-dasharray="3 7" stroke-opacity="0.85"/>
+<line x1="2110.0" y1="1979" x2="2110.0" y2="1997" stroke="#9A968E" stroke-width="2"/>
+<path d="M2110.0 1997.0 C2110.0 2077.0 2110.0 1981.0 2110.0 2061.0" fill="none" stroke="#8A867E" stroke-width="1.6" stroke-dasharray="3 7" stroke-opacity="0.85"/>
+<line x1="2260.0" y1="1979" x2="2260.0" y2="1997" stroke="#9A968E" stroke-width="2"/>
+<path d="M2260.0 1997.0 C2260.0 2109.2 2260.0 2128.8 2260.0 2241.0" fill="none" stroke="#8A867E" stroke-width="1.6" stroke-dasharray="3 7" stroke-opacity="0.85"/>
+<line x1="2560.0" y1="1979" x2="2560.0" y2="1997" stroke="#9A968E" stroke-width="2"/>
+<path d="M2560.0 1997.0 C2560.0 2109.2 2560.0 2128.8 2560.0 2241.0" fill="none" stroke="#8A867E" stroke-width="1.6" stroke-dasharray="3 7" stroke-opacity="0.85"/>
+<line x1="2560.0" y1="1979" x2="2560.0" y2="1997" stroke="#9A968E" stroke-width="2"/>
+<path d="M2560.0 1997.0 C2560.0 2077.0 2560.0 1981.0 2560.0 2061.0" fill="none" stroke="#8A867E" stroke-width="1.6" stroke-dasharray="3 7" stroke-opacity="0.85"/>
+<line x1="2660.0" y1="1979" x2="2660.0" y2="1997" stroke="#9A968E" stroke-width="2"/>
+<path d="M2660.0 1997.0 C2660.0 2192.0 2660.0 2226.0 2660.0 2421.0" fill="none" stroke="#8A867E" stroke-width="1.6" stroke-dasharray="3 7" stroke-opacity="0.85"/>
+<line x1="2660.0" y1="1979" x2="2660.0" y2="1997" stroke="#9A968E" stroke-width="2"/>
+<path d="M2660.0 1997.0 C2660.0 2274.8 2660.0 2323.2 2660.0 2601.0" fill="none" stroke="#8A867E" stroke-width="1.6" stroke-dasharray="3 7" stroke-opacity="0.85"/>
+<line x1="2760.0" y1="1979" x2="2760.0" y2="1997" stroke="#9A968E" stroke-width="2"/>
+<path d="M2760.0 1997.0 C2760.0 2077.0 2784.4 1981.0 2784.4 2061.0" fill="none" stroke="#8A867E" stroke-width="1.6" stroke-dasharray="3 7" stroke-opacity="0.85"/>
+<line x1="2860.0" y1="1979" x2="2860.0" y2="1997" stroke="#9A968E" stroke-width="2"/>
+<path d="M2860.0 1997.0 C2860.0 2109.2 2860.0 2128.8 2860.0 2241.0" fill="none" stroke="#8A867E" stroke-width="1.6" stroke-dasharray="3 7" stroke-opacity="0.85"/>
+<line x1="2860.0" y1="1979" x2="2860.0" y2="1997" stroke="#9A968E" stroke-width="2"/>
+<path d="M2860.0 1997.0 C2860.0 2274.8 2870.6 2323.2 2870.6 2601.0" fill="none" stroke="#8A867E" stroke-width="1.6" stroke-dasharray="3 7" stroke-opacity="0.85"/>
+<line x1="2860.0" y1="1979" x2="2860.0" y2="1997" stroke="#9A968E" stroke-width="2"/>
+<path d="M2860.0 1997.0 C2860.0 2192.0 2905.4 2226.0 2905.4 2421.0" fill="none" stroke="#8A867E" stroke-width="1.6" stroke-dasharray="3 7" stroke-opacity="0.85"/>
+<line x1="2960.0" y1="1979" x2="2960.0" y2="1997" stroke="#9A968E" stroke-width="2"/>
+<path d="M2960.0 1997.0 C3040.0 1997.0 2946.3 2061.0 3026.3 2061.0" fill="none" stroke="#8A867E" stroke-width="1.6" stroke-dasharray="3 7" stroke-opacity="0.85"/>
+<line x1="2960.0" y1="1979" x2="2960.0" y2="1997" stroke="#9A968E" stroke-width="2"/>
+<path d="M2960.0 1997.0 C2960.0 2109.2 3095.0 2128.8 3095.0 2241.0" fill="none" stroke="#8A867E" stroke-width="1.6" stroke-dasharray="3 7" stroke-opacity="0.85"/>
+<line x1="3060.0" y1="1979" x2="3060.0" y2="1997" stroke="#9A968E" stroke-width="2"/>
+<path d="M3060.0 1997.0 C3060.0 2274.8 3105.6 2323.2 3105.6 2601.0" fill="none" stroke="#8A867E" stroke-width="1.6" stroke-dasharray="3 7" stroke-opacity="0.85"/>
+<line x1="3260.0" y1="1979" x2="3260.0" y2="1997" stroke="#9A968E" stroke-width="2"/>
+<path d="M3260.0 1997.0 C3260.0 2077.0 3260.0 1981.0 3260.0 2061.0" fill="none" stroke="#8A867E" stroke-width="1.6" stroke-dasharray="3 7" stroke-opacity="0.85"/>
+<line x1="3360.0" y1="1979" x2="3360.0" y2="1997" stroke="#9A968E" stroke-width="2"/>
+<path d="M3360.0 1997.0 C3360.0 2274.8 3360.0 2323.2 3360.0 2601.0" fill="none" stroke="#8A867E" stroke-width="1.6" stroke-dasharray="3 7" stroke-opacity="0.85"/>
+<line x1="3360.0" y1="1979" x2="3360.0" y2="1997" stroke="#9A968E" stroke-width="2"/>
+<path d="M3360.0 1997.0 C3360.0 2109.2 3360.0 2128.8 3360.0 2241.0" fill="none" stroke="#8A867E" stroke-width="1.6" stroke-dasharray="3 7" stroke-opacity="0.85"/>
+<circle cx="460" cy="740" r="63" fill="none" stroke="#79B4DE" stroke-width="6.5"/>
+<circle cx="460" cy="740" r="55" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="460" cy="740" r="48" fill="#1A1A1A"/>
+<g stroke="#F0EDE6" fill="none" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"><rect x="436.8" y="718.1" width="46.4" height="43.8" rx="3.2"/><rect x="443.9" y="724.5" width="32.2" height="25.1" fill="#F0EDE6" opacity=".8" stroke="none"/></g>
+<rect x="384.6" y="545.0" width="150.8" height="43.0" rx="21.5" fill="#FFFFFF"/>
+<text x="460.0" y="575.1" fill="#0B0B0B" font-size="25.0" font-weight="700" text-anchor="middle" letter-spacing="0.6">MEMENTO</text>
+<circle cx="760" cy="740" r="55" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="760" cy="740" r="48" fill="#1A1A1A"/>
+<g stroke="#F0EDE6" fill="none" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="760.0" cy="740.0" r="13.5"/><line x1="780.0" y1="740.0" x2="788.4" y2="740.0"/><line x1="774.1" y1="754.1" x2="780.1" y2="760.1"/><line x1="760.0" y1="760.0" x2="760.0" y2="768.4"/><line x1="745.9" y1="754.1" x2="739.9" y2="760.1"/><line x1="740.0" y1="740.0" x2="731.6" y2="740.0"/><line x1="745.9" y1="725.9" x2="739.9" y2="719.9"/><line x1="760.0" y1="720.0" x2="760.0" y2="711.6"/><line x1="774.1" y1="725.9" x2="780.1" y2="719.9"/></g>
+<rect x="677.0" y="545.0" width="166.0" height="43.0" rx="21.5" fill="#FFFFFF"/>
+<text x="760.0" y="575.1" fill="#0B0B0B" font-size="25.0" font-weight="700" text-anchor="middle" letter-spacing="0.6">INSOMNIA</text>
+<circle cx="1060" cy="740" r="126" fill="none" stroke="#79B4DE" stroke-width="6.5"/>
+<circle cx="1060" cy="740" r="117" fill="none" stroke="#FF8A5B" stroke-width="6.5"/>
+<circle cx="1060" cy="740" r="108" fill="none" stroke="#9AA6AD" stroke-width="6.5"/>
+<circle cx="1060" cy="740" r="99" fill="none" stroke="#A970E8" stroke-width="6.5"/>
+<circle cx="1060" cy="740" r="90" fill="none" stroke="#3E9BE9" stroke-width="6.5"/>
+<circle cx="1060" cy="740" r="81" fill="none" stroke="#E8503A" stroke-width="6.5"/>
+<circle cx="1060" cy="740" r="72" fill="none" stroke="#3DDC84" stroke-width="6.5"/>
+<circle cx="1060" cy="740" r="63" fill="none" stroke="#F5A623" stroke-width="6.5"/>
+<circle cx="1060" cy="740" r="55" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="1060" cy="740" r="48" fill="#1A1A1A"/>
+<g stroke="#F0EDE6" fill="none" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1029.4 731.0 C1043.9 723.9 1049.0 743.2 1060.0 756.8 C1071.0 743.2 1076.1 723.9 1090.6 731.0 C1079.3 736.8 1073.5 725.2 1060.0 733.6 C1046.5 725.2 1040.7 736.8 1029.4 731.0Z" fill="#F0EDE6" stroke="none"/></g>
+<rect x="938.9" y="545.0" width="242.2" height="43.0" rx="21.5" fill="#FFFFFF"/>
+<text x="1060.0" y="575.1" fill="#0B0B0B" font-size="25.0" font-weight="700" text-anchor="middle" letter-spacing="0.6">BATMAN BEGINS</text>
+<circle cx="1360" cy="740" r="72" fill="none" stroke="#E8503A" stroke-width="6.5"/>
+<circle cx="1360" cy="740" r="63" fill="none" stroke="#F5A623" stroke-width="6.5"/>
+<circle cx="1360" cy="740" r="55" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="1360" cy="740" r="48" fill="#1A1A1A"/>
+<g stroke="#F0EDE6" fill="none" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="1360.0" cy="720.7" r="7.7" fill="#F0EDE6" stroke="none"/><line x1="1360.0" y1="728.4" x2="1360.0" y2="763.2"/><line x1="1343.9" y1="736.1" x2="1376.1" y2="736.1"/><line x1="1343.9" y1="743.2" x2="1376.1" y2="743.2"/><line x1="1343.9" y1="750.3" x2="1376.1" y2="750.3"/><line x1="1343.9" y1="757.4" x2="1376.1" y2="757.4"/></g>
+<rect x="1246.5" y="545.0" width="227.0" height="43.0" rx="21.5" fill="#FFFFFF"/>
+<text x="1360.0" y="575.1" fill="#0B0B0B" font-size="25.0" font-weight="700" text-anchor="middle" letter-spacing="0.6">THE PRESTIGE</text>
+<circle cx="1660" cy="740" r="117" fill="none" stroke="#FFD166" stroke-width="6.5"/>
+<circle cx="1660" cy="740" r="108" fill="none" stroke="#D98A80" stroke-width="6.5"/>
+<circle cx="1660" cy="740" r="99" fill="none" stroke="#A970E8" stroke-width="6.5"/>
+<circle cx="1660" cy="740" r="90" fill="none" stroke="#3E9BE9" stroke-width="6.5"/>
+<circle cx="1660" cy="740" r="81" fill="none" stroke="#E8503A" stroke-width="6.5"/>
+<circle cx="1660" cy="740" r="72" fill="none" stroke="#3DDC84" stroke-width="6.5"/>
+<circle cx="1660" cy="740" r="63" fill="none" stroke="#F5A623" stroke-width="6.5"/>
+<circle cx="1660" cy="740" r="55" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="1660" cy="740" r="48" fill="#1A1A1A"/>
+<g stroke="#F0EDE6" fill="none" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1629.4 731.0 C1643.9 723.9 1649.0 743.2 1660.0 756.8 C1671.0 743.2 1676.1 723.9 1690.6 731.0 C1679.3 736.8 1673.5 725.2 1660.0 733.6 C1646.5 725.2 1640.7 736.8 1629.4 731.0Z" fill="#F0EDE6" stroke="none"/></g>
+<rect x="1523.6" y="545.0" width="272.8" height="43.0" rx="21.5" fill="#FFFFFF"/>
+<text x="1660.0" y="575.1" fill="#0B0B0B" font-size="25.0" font-weight="700" text-anchor="middle" letter-spacing="0.6">THE DARK KNIGHT</text>
+<circle cx="1960" cy="740" r="117" fill="none" stroke="#22D3EE" stroke-width="6.5"/>
+<circle cx="1960" cy="740" r="108" fill="none" stroke="#C2A3FF" stroke-width="6.5"/>
+<circle cx="1960" cy="740" r="99" fill="none" stroke="#5BE3A6" stroke-width="6.5"/>
+<circle cx="1960" cy="740" r="90" fill="none" stroke="#FF8A5B" stroke-width="6.5"/>
+<circle cx="1960" cy="740" r="81" fill="none" stroke="#F2D024" stroke-width="6.5"/>
+<circle cx="1960" cy="740" r="72" fill="none" stroke="#3DDC84" stroke-width="6.5"/>
+<circle cx="1960" cy="740" r="63" fill="none" stroke="#F5A623" stroke-width="6.5"/>
+<circle cx="1960" cy="740" r="55" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="1960" cy="740" r="48" fill="#1A1A1A"/>
+<g stroke="#F0EDE6" fill="none" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1940.7 726.5 L1979.3 726.5 L1960.0 763.2Z" fill="#F0EDE6" stroke="none"/><ellipse cx="1960.0" cy="726.5" rx="19.3" ry="5.5"/></g>
+<rect x="1869.4" y="545.0" width="181.2" height="43.0" rx="21.5" fill="#FFFFFF"/>
+<text x="1960.0" y="575.1" fill="#0B0B0B" font-size="25.0" font-weight="700" text-anchor="middle" letter-spacing="0.6">INCEPTION</text>
+<circle cx="2260" cy="740" r="171" fill="none" stroke="#7E92FF" stroke-width="6.5"/>
+<circle cx="2260" cy="740" r="162" fill="none" stroke="#F58CB0" stroke-width="6.5"/>
+<circle cx="2260" cy="740" r="153" fill="none" stroke="#D98A80" stroke-width="6.5"/>
+<circle cx="2260" cy="740" r="144" fill="none" stroke="#C2A3FF" stroke-width="6.5"/>
+<circle cx="2260" cy="740" r="135" fill="none" stroke="#5BE3A6" stroke-width="6.5"/>
+<circle cx="2260" cy="740" r="126" fill="none" stroke="#9AA6AD" stroke-width="6.5"/>
+<circle cx="2260" cy="740" r="117" fill="none" stroke="#FF62B0" stroke-width="6.5"/>
+<circle cx="2260" cy="740" r="108" fill="none" stroke="#F2D024" stroke-width="6.5"/>
+<circle cx="2260" cy="740" r="99" fill="none" stroke="#A970E8" stroke-width="6.5"/>
+<circle cx="2260" cy="740" r="90" fill="none" stroke="#3E9BE9" stroke-width="6.5"/>
+<circle cx="2260" cy="740" r="81" fill="none" stroke="#E8503A" stroke-width="6.5"/>
+<circle cx="2260" cy="740" r="72" fill="none" stroke="#3DDC84" stroke-width="6.5"/>
+<circle cx="2260" cy="740" r="63" fill="none" stroke="#F5A623" stroke-width="6.5"/>
+<circle cx="2260" cy="740" r="55" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="2260" cy="740" r="48" fill="#1A1A1A"/>
+<g stroke="#F0EDE6" fill="none" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2229.4 731.0 C2243.9 723.9 2249.0 743.2 2260.0 756.8 C2271.0 743.2 2276.1 723.9 2290.6 731.0 C2279.3 736.8 2273.5 725.2 2260.0 733.6 C2246.5 725.2 2240.7 736.8 2229.4 731.0Z" fill="#F0EDE6" stroke="none"/></g>
+<rect x="2116.0" y="513.2" width="288.0" height="32.8" rx="16.4" fill="#FFFFFF"/>
+<text x="2260.0" y="536.2" fill="#0B0B0B" font-size="19.0" font-weight="700" text-anchor="middle" letter-spacing="0.6">THE DARK KNIGHT RISES</text>
+<circle cx="2560" cy="740" r="90" fill="none" stroke="#9BE35B" stroke-width="6.5"/>
+<circle cx="2560" cy="740" r="81" fill="none" stroke="#12C2B0" stroke-width="6.5"/>
+<circle cx="2560" cy="740" r="72" fill="none" stroke="#FF62B0" stroke-width="6.5"/>
+<circle cx="2560" cy="740" r="63" fill="none" stroke="#F5A623" stroke-width="6.5"/>
+<circle cx="2560" cy="740" r="55" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="2560" cy="740" r="48" fill="#1A1A1A"/>
+<g stroke="#F0EDE6" fill="none" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="2560.0" cy="740.0" r="9.0" opacity="1.00"/><circle cx="2560.0" cy="740.0" r="16.1" opacity="0.80"/><circle cx="2560.0" cy="740.0" r="23.9" opacity="0.60"/><circle cx="2560.0" cy="740.0" r="30.6" opacity="0.40"/></g>
+<rect x="2446.5" y="545.0" width="227.0" height="43.0" rx="21.5" fill="#FFFFFF"/>
+<text x="2560.0" y="575.1" fill="#0B0B0B" font-size="25.0" font-weight="700" text-anchor="middle" letter-spacing="0.6">INTERSTELLAR</text>
+<circle cx="2860" cy="740" r="90" fill="none" stroke="#EF7A22" stroke-width="6.5"/>
+<circle cx="2860" cy="740" r="81" fill="none" stroke="#F2D024" stroke-width="6.5"/>
+<circle cx="2860" cy="740" r="72" fill="none" stroke="#3DDC84" stroke-width="6.5"/>
+<circle cx="2860" cy="740" r="63" fill="none" stroke="#F5A623" stroke-width="6.5"/>
+<circle cx="2860" cy="740" r="55" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="2860" cy="740" r="48" fill="#1A1A1A"/>
+<g stroke="#F0EDE6" fill="none" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"><line x1="2831.0" y1="745.8" x2="2889.0" y2="745.8" opacity="1.00"/><line x1="2831.0" y1="754.8" x2="2889.0" y2="754.8" opacity="0.75"/><line x1="2831.0" y1="763.9" x2="2889.0" y2="763.9" opacity="0.50"/><path d="M2842.3 733.6 L2877.7 733.6 L2869.7 720.0 L2850.3 720.0Z" fill="#F0EDE6" stroke="none"/></g>
+<rect x="2784.6" y="545.0" width="150.8" height="43.0" rx="21.5" fill="#FFFFFF"/>
+<text x="2860.0" y="575.1" fill="#0B0B0B" font-size="25.0" font-weight="700" text-anchor="middle" letter-spacing="0.6">DUNKIRK</text>
+<circle cx="3160" cy="740" r="90" fill="none" stroke="#4FD3E0" stroke-width="6.5"/>
+<circle cx="3160" cy="740" r="81" fill="none" stroke="#8C93FF" stroke-width="6.5"/>
+<circle cx="3160" cy="740" r="72" fill="none" stroke="#EF7A22" stroke-width="6.5"/>
+<circle cx="3160" cy="740" r="63" fill="none" stroke="#F5A623" stroke-width="6.5"/>
+<circle cx="3160" cy="740" r="55" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="3160" cy="740" r="48" fill="#1A1A1A"/>
+<g stroke="#F0EDE6" fill="none" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3132.6 730.3 L3176.1 730.3 M3166.4 721.3 L3177.7 730.3 L3166.4 739.4"/><path d="M3187.4 751.3 L3143.9 751.3 M3153.6 742.3 L3142.3 751.3 L3153.6 760.3"/></g>
+<rect x="3099.9" y="545.0" width="120.2" height="43.0" rx="21.5" fill="#FFFFFF"/>
+<text x="3160.0" y="575.1" fill="#0B0B0B" font-size="25.0" font-weight="700" text-anchor="middle" letter-spacing="0.6">TENET</text>
+<circle cx="3460" cy="740" r="108" fill="none" stroke="#C7BE58" stroke-width="6.5"/>
+<circle cx="3460" cy="740" r="99" fill="none" stroke="#F58CB0" stroke-width="6.5"/>
+<circle cx="3460" cy="740" r="90" fill="none" stroke="#9BE35B" stroke-width="6.5"/>
+<circle cx="3460" cy="740" r="81" fill="none" stroke="#FFD166" stroke-width="6.5"/>
+<circle cx="3460" cy="740" r="72" fill="none" stroke="#3E9BE9" stroke-width="6.5"/>
+<circle cx="3460" cy="740" r="63" fill="none" stroke="#3DDC84" stroke-width="6.5"/>
+<circle cx="3460" cy="740" r="55" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="3460" cy="740" r="48" fill="#1A1A1A"/>
+<g stroke="#F0EDE6" fill="none" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="3460.0" cy="740.0" r="5.5" fill="#F0EDE6" stroke="none"/><ellipse cx="3460.0" cy="740.0" rx="29.7" ry="11.0" transform="rotate(0 3460.0 740.0)"/><ellipse cx="3460.0" cy="740.0" rx="29.7" ry="11.0" transform="rotate(60 3460.0 740.0)"/><ellipse cx="3460.0" cy="740.0" rx="29.7" ry="11.0" transform="rotate(120 3460.0 740.0)"/></g>
+<rect x="3354.1" y="545.0" width="211.8" height="43.0" rx="21.5" fill="#FFFFFF"/>
+<text x="3460.0" y="575.1" fill="#0B0B0B" font-size="25.0" font-weight="700" text-anchor="middle" letter-spacing="0.6">OPPENHEIMER</text>
+<circle cx="3760" cy="740" r="117" fill="none" stroke="#7E92FF" stroke-width="6.5"/>
+<circle cx="3760" cy="740" r="108" fill="none" stroke="#C7BE58" stroke-width="6.5"/>
+<circle cx="3760" cy="740" r="99" fill="none" stroke="#4FD3E0" stroke-width="6.5"/>
+<circle cx="3760" cy="740" r="90" fill="none" stroke="#8C93FF" stroke-width="6.5"/>
+<circle cx="3760" cy="740" r="81" fill="none" stroke="#12C2B0" stroke-width="6.5"/>
+<circle cx="3760" cy="740" r="72" fill="none" stroke="#22D3EE" stroke-width="6.5"/>
+<circle cx="3760" cy="740" r="63" fill="none" stroke="#FF62B0" stroke-width="6.5"/>
+<circle cx="3760" cy="740" r="55" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="3760" cy="740" r="48" fill="#1A1A1A"/>
+<g stroke="#F0EDE6" fill="none" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3732.6 751.6 L3787.4 751.6 L3776.1 763.2 L3743.9 763.2Z" fill="#F0EDE6" stroke="none"/><line x1="3760.0" y1="749.7" x2="3760.0" y2="712.6"/><path d="M3760.0 714.9 L3780.0 723.9 L3760.0 737.4Z" fill="#F0EDE6" stroke="none"/></g>
+<rect x="3654.1" y="545.0" width="211.8" height="43.0" rx="21.5" fill="#FFFFFF"/>
+<text x="3760.0" y="575.1" fill="#0B0B0B" font-size="25.0" font-weight="700" text-anchor="middle" letter-spacing="0.6">THE ODYSSEY</text>
+<circle cx="2275.0" cy="1290" r="55" fill="none" stroke="#FF62B0" stroke-width="6.5"/>
+<circle cx="2275.0" cy="1290" r="47" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="2275.0" cy="1290" r="40" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><line x1="2253.2" y1="1306.4" x2="2296.8" y2="1276.4"/><line x1="2253.2" y1="1276.4" x2="2296.8" y2="1306.4"/><line x1="2251.8" y1="1291.4" x2="2298.2" y2="1291.4"/></g>
+<rect x="2159.1" y="1366.0" width="231.9" height="37.8" rx="18.9" fill="#FFFFFF"/>
+<text x="2275.0" y="1392.5" fill="#0B0B0B" font-size="22.0" font-weight="700" text-anchor="middle" letter-spacing="0.6">LES MISÉRABLES</text>
+<rect x="2242.0" y="1406.5" width="66.1" height="28.5" rx="10" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="2275.0" y="1424.0" fill="#B9B5AC" font-size="19" text-anchor="middle">2012</text>
+<circle cx="2725.0" cy="1290" r="55" fill="none" stroke="#12C2B0" stroke-width="6.5"/>
+<circle cx="2725.0" cy="1290" r="47" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="2725.0" cy="1290" r="40" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="2725.0" cy="1290.0" r="19.6"/><path d="M2705.9 1284.5 L2744.1 1284.5 M2708.1 1297.1 L2741.9 1297.1" opacity=".7"/></g>
+<rect x="2629.2" y="1366.0" width="191.6" height="37.8" rx="18.9" fill="#FFFFFF"/>
+<text x="2725.0" y="1392.5" fill="#0B0B0B" font-size="22.0" font-weight="700" text-anchor="middle" letter-spacing="0.6">THE MARTIAN</text>
+<rect x="2692.0" y="1406.5" width="66.1" height="28.5" rx="10" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="2725.0" y="1424.0" fill="#B9B5AC" font-size="19" text-anchor="middle">2015</text>
+<circle cx="3160.0" cy="1290" r="47" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="3160.0" cy="1290" r="40" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><line x1="3160.0" y1="1290.0" x2="3184.6" y2="1290.0"/><line x1="3160.0" y1="1290.0" x2="3172.3" y2="1311.3"/><line x1="3160.0" y1="1290.0" x2="3147.7" y2="1311.3"/><line x1="3160.0" y1="1290.0" x2="3135.4" y2="1290.0"/><line x1="3160.0" y1="1290.0" x2="3147.7" y2="1268.7"/><line x1="3160.0" y1="1290.0" x2="3172.3" y2="1268.7"/><polygon points="3169.5,1290.0 3164.8,1298.3 3155.2,1298.3 3150.5,1290.0 3155.2,1281.7 3164.8,1281.7"/><polygon points="3178.6,1290.0 3169.3,1306.1 3150.7,1306.1 3141.4,1290.0 3150.7,1273.9 3169.3,1273.9"/></g>
+<rect x="3070.9" y="1366.0" width="178.2" height="37.8" rx="18.9" fill="#FFFFFF"/>
+<text x="3160.0" y="1392.5" fill="#0B0B0B" font-size="22.0" font-weight="700" text-anchor="middle" letter-spacing="0.6">SPIDER-MAN</text>
+<rect x="3110.4" y="1406.5" width="99.1" height="28.5" rx="10" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="3160.0" y="1424.0" fill="#B9B5AC" font-size="19" text-anchor="middle">2017–21</text>
+<circle cx="3595.0" cy="1290" r="55" fill="none" stroke="#8C93FF" stroke-width="6.5"/>
+<circle cx="3595.0" cy="1290" r="47" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="3595.0" cy="1290" r="40" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3569.1 1282.4 C3581.4 1276.4 3585.7 1292.7 3595.0 1304.2 C3604.3 1292.7 3608.6 1276.4 3620.9 1282.4 C3611.4 1287.3 3606.5 1277.5 3595.0 1284.5 C3583.5 1277.5 3578.6 1287.3 3569.1 1282.4Z" fill="#CFCBC2" stroke="none"/></g>
+<rect x="3505.9" y="1366.0" width="178.2" height="37.8" rx="18.9" fill="#FFFFFF"/>
+<text x="3595.0" y="1392.5" fill="#0B0B0B" font-size="22.0" font-weight="700" text-anchor="middle" letter-spacing="0.6">THE BATMAN</text>
+<rect x="3562.0" y="1406.5" width="66.1" height="28.5" rx="10" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="3595.0" y="1424.0" fill="#B9B5AC" font-size="19" text-anchor="middle">2022</text>
+<circle cx="2035.0" cy="1620" r="47" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="2035.0" cy="1620" r="40" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2010.4 1620.0 Q2035.0 1601.4 2059.6 1620.0 Q2035.0 1638.6 2010.4 1620.0Z"/><circle cx="2035.0" cy="1620.0" r="6.8" fill="#CFCBC2" stroke="none"/></g>
+<rect x="1892.2" y="1696.0" width="285.6" height="37.8" rx="18.9" fill="#FFFFFF"/>
+<text x="2035.0" y="1722.5" fill="#0B0B0B" font-size="22.0" font-weight="700" text-anchor="middle" letter-spacing="0.6">PERSON OF INTEREST</text>
+<rect x="1985.4" y="1736.5" width="99.1" height="28.5" rx="10" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="2035.0" y="1754.0" fill="#B9B5AC" font-size="19" text-anchor="middle">2011–16</text>
+<circle cx="2530.0" cy="1620" r="64" fill="none" stroke="#F2D024" stroke-width="6.5"/>
+<circle cx="2530.0" cy="1620" r="55" fill="none" stroke="#3DDC84" stroke-width="6.5"/>
+<circle cx="2530.0" cy="1620" r="47" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="2530.0" cy="1620" r="40" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2513.1 1623.3 Q2516.4 1603.6 2534.9 1606.4 Q2546.4 1608.5 2545.0 1623.3Z" fill="#CFCBC2" stroke="none"/><path d="M2510.9 1623.8 L2555.1 1625.5 L2545.0 1630.4 L2512.0 1629.3Z" fill="#CFCBC2" stroke="none"/></g>
+<rect x="2414.1" y="1705.0" width="231.9" height="37.8" rx="18.9" fill="#FFFFFF"/>
+<text x="2530.0" y="1731.5" fill="#0B0B0B" font-size="22.0" font-weight="700" text-anchor="middle" letter-spacing="0.6">PEAKY BLINDERS</text>
+<rect x="2480.4" y="1745.5" width="99.1" height="28.5" rx="10" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="2530.0" y="1763.0" fill="#B9B5AC" font-size="19" text-anchor="middle">2013–22</text>
+<circle cx="2965.0" cy="1620" r="47" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="2965.0" cy="1620" r="40" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="2965.0" cy="1620.0" r="22.4"/><line x1="2948.6" y1="1600.4" x2="2948.6" y2="1639.6" opacity=".55"/><line x1="2956.8" y1="1600.4" x2="2956.8" y2="1639.6" opacity=".55"/><line x1="2965.0" y1="1600.4" x2="2965.0" y2="1639.6" opacity=".55"/><line x1="2973.2" y1="1600.4" x2="2973.2" y2="1639.6" opacity=".55"/><line x1="2981.4" y1="1600.4" x2="2981.4" y2="1639.6" opacity=".55"/><path d="M2965.0 1597.6 A22.4 22.4 0 0 0 2965.0 1642.4Z" fill="#CFCBC2" opacity=".25" stroke="none"/></g>
+<rect x="2882.6" y="1696.0" width="164.8" height="37.8" rx="18.9" fill="#FFFFFF"/>
+<text x="2965.0" y="1722.5" fill="#0B0B0B" font-size="22.0" font-weight="700" text-anchor="middle" letter-spacing="0.6">WESTWORLD</text>
+<rect x="2915.4" y="1736.5" width="99.1" height="28.5" rx="10" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="2965.0" y="1754.0" fill="#B9B5AC" font-size="19" text-anchor="middle">2016–22</text>
+<circle cx="3385.0" cy="1620" r="55" fill="none" stroke="#FFD166" stroke-width="6.5"/>
+<circle cx="3385.0" cy="1620" r="47" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="3385.0" cy="1620" r="40" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="3394.3" cy="1608.5" r="7.1" fill="#CFCBC2" stroke="none"/><path d="M3359.9 1627.6 Q3376.8 1612.4 3394.5 1626.5 Q3404.1 1633.6 3410.1 1628.2"/><path d="M3359.9 1638.6 Q3382.3 1626.5 3410.1 1638.0" opacity=".6"/></g>
+<rect x="3289.2" y="1696.0" width="191.6" height="37.8" rx="18.9" fill="#FFFFFF"/>
+<text x="3385.0" y="1722.5" fill="#0B0B0B" font-size="22.0" font-weight="700" text-anchor="middle" letter-spacing="0.6">DUNE I &amp; II</text>
+<rect x="3335.4" y="1736.5" width="99.1" height="28.5" rx="10" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="3385.0" y="1754.0" fill="#B9B5AC" font-size="19" text-anchor="middle">2021–24</text>
+<circle cx="3760.0" cy="1620" r="47" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="3760.0" cy="1620" r="40" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="3760.0" cy="1620.0" r="16.9"/><line x1="3776.9" y1="1620.0" x2="3785.1" y2="1620.0" stroke-width="5.5"/><line x1="3772.0" y1="1632.0" x2="3777.7" y2="1637.7" stroke-width="5.5"/><line x1="3760.0" y1="1636.9" x2="3760.0" y2="1645.1" stroke-width="5.5"/><line x1="3748.0" y1="1632.0" x2="3742.3" y2="1637.7" stroke-width="5.5"/><line x1="3743.1" y1="1620.0" x2="3734.9" y2="1620.0" stroke-width="5.5"/><line x1="3748.0" y1="1608.0" x2="3742.3" y2="1602.3" stroke-width="5.5"/><line x1="3760.0" y1="1603.1" x2="3760.0" y2="1594.9" stroke-width="5.5"/><line x1="3772.0" y1="1608.0" x2="3777.7" y2="1602.3" stroke-width="5.5"/><circle cx="3760.0" cy="1620.0" r="5.5" fill="#CFCBC2" stroke="none"/></g>
+<rect x="3691.0" y="1696.0" width="137.9" height="37.8" rx="18.9" fill="#FFFFFF"/>
+<text x="3760.0" y="1722.5" fill="#0B0B0B" font-size="22.0" font-weight="700" text-anchor="middle" letter-spacing="0.6">FALLOUT</text>
+<rect x="3727.0" y="1736.5" width="66.1" height="28.5" rx="10" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="3760.0" y="1754.0" fill="#B9B5AC" font-size="19" text-anchor="middle">2024</text>
+<circle cx="1660.0" cy="2085" r="25" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="1660.0" cy="2085" r="18" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="1660.0,2072.7 1670.6,2078.9 1670.6,2091.1 1660.0,2097.3 1649.4,2091.1 1649.4,2078.9"/><path d="M1660.0 2072.7 L1660.0 2097.3 M1649.4 2078.9 L1670.6 2091.1" opacity=".55"/></g>
+<rect x="1547.0" y="2111.0" width="225.9" height="51.0" rx="9" fill="#0B0B0B" fill-opacity="0.92" stroke="#4A4640" stroke-width="1.2"/>
+<text x="1660.0" y="2130.0" fill="#E6E2D9" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.4">IRON MAN</text>
+<text x="1560.0" y="2150.0" fill="#D4574E" font-size="12" font-weight="600">Robert Downey Jr.</text>
+<text x="1690.4" y="2150.0" fill="#9A968E" font-size="12">Tony Stark</text>
+<circle cx="2110.0" cy="2085" r="25" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="2110.0" cy="2085" r="18" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="2110.0,2072.7 2120.6,2078.9 2120.6,2091.1 2110.0,2097.3 2099.4,2091.1 2099.4,2078.9"/><path d="M2110.0 2072.7 L2110.0 2097.3 M2099.4 2078.9 L2120.6 2091.1" opacity=".55"/></g>
+<rect x="1993.6" y="2111.0" width="232.9" height="72.0" rx="9" fill="#0B0B0B" fill-opacity="0.92" stroke="#4A4640" stroke-width="1.2"/>
+<text x="2110.0" y="2130.0" fill="#E6E2D9" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.4">THOR</text>
+<text x="2037.9" y="2150.0" fill="#BFA2DB" font-size="12" font-weight="600">Anthony Hopkins</text>
+<text x="2154.3" y="2150.0" fill="#9A968E" font-size="12">Odin</text>
+<text x="2006.6" y="2171.0" fill="#9FB8C8" font-size="12" font-weight="600">Stellan Skarsgård</text>
+<text x="2136.9" y="2171.0" fill="#9A968E" font-size="12">Erik Selvig</text>
+<circle cx="2260.0" cy="2265" r="25" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="2260.0" cy="2265" r="18" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="2260.0,2252.7 2270.6,2258.9 2270.6,2271.1 2260.0,2277.3 2249.4,2271.1 2249.4,2258.9"/><path d="M2260.0 2252.7 L2260.0 2277.3 M2249.4 2258.9 L2270.6 2271.1" opacity=".55"/></g>
+<rect x="2140.1" y="2291.0" width="239.8" height="93.0" rx="9" fill="#0B0B0B" fill-opacity="0.92" stroke="#4A4640" stroke-width="1.2"/>
+<text x="2260.0" y="2310.0" fill="#E6E2D9" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.4">THE AVENGERS</text>
+<text x="2153.1" y="2330.0" fill="#E05C7A" font-size="12" font-weight="600">Scarlett Johansson</text>
+<text x="2290.4" y="2330.0" fill="#9A968E" font-size="12">Black Widow</text>
+<text x="2160.0" y="2351.0" fill="#D4574E" font-size="12" font-weight="600">Robert Downey Jr.</text>
+<text x="2290.4" y="2351.0" fill="#9A968E" font-size="12">Tony Stark</text>
+<text x="2156.6" y="2372.0" fill="#9FB8C8" font-size="12" font-weight="600">Stellan Skarsgård</text>
+<text x="2286.9" y="2372.0" fill="#9A968E" font-size="12">Erik Selvig</text>
+<circle cx="2560.0" cy="2265" r="25" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="2560.0" cy="2265" r="18" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="2560.0,2252.7 2570.6,2258.9 2570.6,2271.1 2560.0,2277.3 2549.4,2271.1 2549.4,2258.9"/><path d="M2560.0 2252.7 L2560.0 2277.3 M2549.4 2258.9 L2570.6 2271.1" opacity=".55"/></g>
+<rect x="2450.5" y="2291.0" width="219.0" height="51.0" rx="9" fill="#0B0B0B" fill-opacity="0.92" stroke="#4A4640" stroke-width="1.2"/>
+<text x="2560.0" y="2310.0" fill="#E6E2D9" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.4">THE WINTER SOLDIER</text>
+<text x="2463.5" y="2330.0" fill="#7C9EB2" font-size="12" font-weight="600">Sebastian Stan</text>
+<text x="2573.0" y="2330.0" fill="#9A968E" font-size="12">Bucky Barnes</text>
+<circle cx="2560.0" cy="2085" r="25" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="2560.0" cy="2085" r="18" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="2560.0,2072.7 2570.6,2078.9 2570.6,2091.1 2560.0,2097.3 2549.4,2091.1 2549.4,2078.9"/><path d="M2560.0 2072.7 L2560.0 2097.3 M2549.4 2078.9 L2570.6 2091.1" opacity=".55"/></g>
+<rect x="2475.0" y="2111.0" width="170.0" height="51.0" rx="9" fill="#0B0B0B" fill-opacity="0.92" stroke="#4A4640" stroke-width="1.2"/>
+<text x="2560.0" y="2130.0" fill="#E6E2D9" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.4">GUARDIANS VOL. 1</text>
+<text x="2494.8" y="2150.0" fill="#6B8E23" font-size="12" font-weight="600">Dave Bautista</text>
+<text x="2597.3" y="2150.0" fill="#9A968E" font-size="12">Drax</text>
+<circle cx="2660.0" cy="2445" r="25" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="2660.0" cy="2445" r="18" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="2660.0,2432.7 2670.6,2438.9 2670.6,2451.1 2660.0,2457.3 2649.4,2451.1 2649.4,2438.9"/><path d="M2660.0 2432.7 L2660.0 2457.3 M2649.4 2438.9 L2670.6 2451.1" opacity=".55"/></g>
+<rect x="2533.1" y="2471.0" width="253.8" height="51.0" rx="9" fill="#0B0B0B" fill-opacity="0.92" stroke="#4A4640" stroke-width="1.2"/>
+<text x="2660.0" y="2490.0" fill="#E6E2D9" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.4">AGE OF ULTRON</text>
+<text x="2546.1" y="2510.0" fill="#7FB069" font-size="12" font-weight="600">Aaron Taylor-Johnson</text>
+<text x="2697.3" y="2510.0" fill="#9A968E" font-size="12">Quicksilver</text>
+<circle cx="2660.0" cy="2625" r="33" fill="none" stroke="#FFD166" stroke-width="6.5"/>
+<circle cx="2660.0" cy="2625" r="25" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="2660.0" cy="2625" r="18" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="2660.0,2612.7 2670.6,2618.9 2670.6,2631.1 2660.0,2637.3 2649.4,2631.1 2649.4,2618.9"/><path d="M2660.0 2612.7 L2660.0 2637.3 M2649.4 2618.9 L2670.6 2631.1" opacity=".55"/></g>
+<rect x="2564.4" y="2651.0" width="191.1" height="72.0" rx="9" fill="#0B0B0B" fill-opacity="0.92" stroke="#4A4640" stroke-width="1.2"/>
+<text x="2660.0" y="2670.0" fill="#E6E2D9" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.4">ANT-MAN</text>
+<text x="2577.4" y="2690.0" fill="#FFD166" font-size="12" font-weight="600">David Dastmalchian</text>
+<text x="2714.7" y="2690.0" fill="#9A968E" font-size="12">Kurt</text>
+<text x="2598.3" y="2711.0" fill="#C98B6B" font-size="12" font-weight="600">Michael Peña</text>
+<text x="2693.8" y="2711.0" fill="#9A968E" font-size="12">Luis</text>
+<circle cx="2784.4" cy="2085" r="25" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="2784.4" cy="2085" r="18" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="2784.4,2072.7 2795.0,2078.9 2795.0,2091.1 2784.4,2097.3 2773.8,2091.1 2773.8,2078.9"/><path d="M2784.4 2072.7 L2784.4 2097.3 M2773.8 2078.9 L2795.0 2091.1" opacity=".55"/></g>
+<rect x="2661.0" y="2111.0" width="246.8" height="72.0" rx="9" fill="#0B0B0B" fill-opacity="0.92" stroke="#4A4640" stroke-width="1.2"/>
+<text x="2784.4" y="2130.0" fill="#E6E2D9" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.4">DOCTOR STRANGE</text>
+<text x="2674.0" y="2150.0" fill="#9DB4C0" font-size="12" font-weight="600">Benedict Cumberbatch</text>
+<text x="2825.2" y="2150.0" fill="#9A968E" font-size="12">Dr Strange</text>
+<text x="2705.3" y="2171.0" fill="#8FBF9F" font-size="12" font-weight="600">Chiwetel Ejiofor</text>
+<text x="2828.7" y="2171.0" fill="#9A968E" font-size="12">Mordo</text>
+<circle cx="2860.0" cy="2265" r="33" fill="none" stroke="#12C2B0" stroke-width="6.5"/>
+<circle cx="2860.0" cy="2265" r="25" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="2860.0" cy="2265" r="18" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="2860.0,2252.7 2870.6,2258.9 2870.6,2271.1 2860.0,2277.3 2849.4,2271.1 2849.4,2258.9"/><path d="M2860.0 2252.7 L2860.0 2277.3 M2849.4 2258.9 L2870.6 2271.1" opacity=".55"/></g>
+<rect x="2764.4" y="2291.0" width="191.1" height="93.0" rx="9" fill="#0B0B0B" fill-opacity="0.92" stroke="#4A4640" stroke-width="1.2"/>
+<text x="2860.0" y="2310.0" fill="#E6E2D9" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.4">THOR: RAGNAROK</text>
+<text x="2784.4" y="2330.0" fill="#12C2B0" font-size="12" font-weight="600">Matt Damon</text>
+<text x="2866.0" y="2330.0" fill="#9A968E" font-size="12">Actor Loki</text>
+<text x="2777.4" y="2351.0" fill="#F4A261" font-size="12" font-weight="600">Tessa Thompson</text>
+<text x="2886.9" y="2351.0" fill="#9A968E" font-size="12">Valkyrie</text>
+<text x="2787.9" y="2372.0" fill="#BFA2DB" font-size="12" font-weight="600">Anthony Hopkins</text>
+<text x="2904.3" y="2372.0" fill="#9A968E" font-size="12">Odin</text>
+<circle cx="2870.6" cy="2625" r="25" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="2870.6" cy="2625" r="18" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="2870.6,2612.7 2881.2,2618.9 2881.2,2631.1 2870.6,2637.3 2860.0,2631.1 2860.0,2618.9"/><path d="M2870.6 2612.7 L2870.6 2637.3 M2860.0 2618.9 L2881.2 2631.1" opacity=".55"/></g>
+<rect x="2771.6" y="2651.0" width="198.1" height="72.0" rx="9" fill="#0B0B0B" fill-opacity="0.92" stroke="#4A4640" stroke-width="1.2"/>
+<text x="2870.6" y="2670.0" fill="#E6E2D9" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.4">GUARDIANS VOL. 2</text>
+<text x="2784.6" y="2690.0" fill="#B0C4DE" font-size="12" font-weight="600">Elizabeth Debicki</text>
+<text x="2914.9" y="2690.0" fill="#9A968E" font-size="12">Ayesha</text>
+<text x="2805.4" y="2711.0" fill="#6B8E23" font-size="12" font-weight="600">Dave Bautista</text>
+<text x="2907.9" y="2711.0" fill="#9A968E" font-size="12">Drax</text>
+<circle cx="2905.4" cy="2445" r="25" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="2905.4" cy="2445" r="18" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="2905.4,2432.7 2916.0,2438.9 2916.0,2451.1 2905.4,2457.3 2894.8,2451.1 2894.8,2438.9"/><path d="M2905.4 2432.7 L2905.4 2457.3 M2894.8 2438.9 L2916.0 2451.1" opacity=".55"/></g>
+<rect x="2802.9" y="2471.0" width="205.0" height="51.0" rx="9" fill="#0B0B0B" fill-opacity="0.92" stroke="#4A4640" stroke-width="1.2"/>
+<text x="2905.4" y="2490.0" fill="#E6E2D9" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.4">THE PUNISHER</text>
+<text x="2815.9" y="2510.0" fill="#8D8D8D" font-size="12" font-weight="600">Jon Bernthal</text>
+<text x="2911.4" y="2510.0" fill="#9A968E" font-size="12">Frank Castle</text>
+<circle cx="3026.32" cy="2085" r="25" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="3026.32" cy="2085" r="18" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="3026.3,2072.7 3037.0,2078.9 3037.0,2091.1 3026.3,2097.3 3015.7,2091.1 3015.7,2078.9"/><path d="M3026.3 2072.7 L3026.3 2097.3 M3015.7 2078.9 L3037.0 2091.1" opacity=".55"/></g>
+<rect x="2923.8" y="2111.0" width="205.0" height="72.0" rx="9" fill="#0B0B0B" fill-opacity="0.92" stroke="#4A4640" stroke-width="1.2"/>
+<text x="3026.3" y="2130.0" fill="#E6E2D9" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.4">BLACK PANTHER</text>
+<text x="2954.2" y="2150.0" fill="#C77DFF" font-size="12" font-weight="600">Lupita Nyong’o</text>
+<text x="3063.6" y="2150.0" fill="#9A968E" font-size="12">Nakia</text>
+<text x="2936.8" y="2171.0" fill="#94A3B8" font-size="12" font-weight="600">Andy Serkis</text>
+<text x="3025.4" y="2171.0" fill="#9A968E" font-size="12">Ulysses Klaue</text>
+<circle cx="3094.96" cy="2265" r="25" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="3094.96" cy="2265" r="18" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="3095.0,2252.7 3105.6,2258.9 3105.6,2271.1 3095.0,2277.3 3084.3,2271.1 3084.3,2258.9"/><path d="M3095.0 2252.7 L3095.0 2277.3 M3084.3 2258.9 L3105.6 2271.1" opacity=".55"/></g>
+<rect x="2971.6" y="2291.0" width="246.8" height="93.0" rx="9" fill="#0B0B0B" fill-opacity="0.92" stroke="#4A4640" stroke-width="1.2"/>
+<text x="3095.0" y="2310.0" fill="#E6E2D9" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.4">INFINITY WAR</text>
+<text x="3029.8" y="2330.0" fill="#8B5E3C" font-size="12" font-weight="600">Josh Brolin</text>
+<text x="3118.4" y="2330.0" fill="#9A968E" font-size="12">Thanos</text>
+<text x="3015.9" y="2351.0" fill="#5AA9E6" font-size="12" font-weight="600">Tom Holland</text>
+<text x="3104.4" y="2351.0" fill="#9A968E" font-size="12">Spider-Man</text>
+<text x="2984.6" y="2372.0" fill="#9DB4C0" font-size="12" font-weight="600">Benedict Cumberbatch</text>
+<text x="3135.8" y="2372.0" fill="#9A968E" font-size="12">Dr Strange</text>
+<circle cx="3105.56" cy="2625" r="25" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="3105.56" cy="2625" r="18" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="3105.6,2612.7 3116.2,2618.9 3116.2,2631.1 3105.6,2637.3 3094.9,2631.1 3094.9,2618.9"/><path d="M3105.6 2612.7 L3105.6 2637.3 M3094.9 2618.9 L3116.2 2631.1" opacity=".55"/></g>
+<rect x="2985.6" y="2651.0" width="239.8" height="51.0" rx="9" fill="#0B0B0B" fill-opacity="0.92" stroke="#4A4640" stroke-width="1.2"/>
+<text x="3105.6" y="2670.0" fill="#E6E2D9" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.4">ENDGAME</text>
+<text x="2998.6" y="2690.0" fill="#E05C7A" font-size="12" font-weight="600">Scarlett Johansson</text>
+<text x="3135.9" y="2690.0" fill="#9A968E" font-size="12">Black Widow</text>
+<circle cx="3260.0" cy="2085" r="25" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="3260.0" cy="2085" r="18" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="3260.0,2072.7 3270.6,2078.9 3270.6,2091.1 3260.0,2097.3 3249.4,2091.1 3249.4,2078.9"/><path d="M3260.0 2072.7 L3260.0 2097.3 M3249.4 2078.9 L3270.6 2091.1" opacity=".55"/></g>
+<rect x="3150.5" y="2111.0" width="219.0" height="51.0" rx="9" fill="#0B0B0B" fill-opacity="0.92" stroke="#4A4640" stroke-width="1.2"/>
+<text x="3260.0" y="2130.0" fill="#E6E2D9" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.4">BLACK WIDOW</text>
+<text x="3163.5" y="2150.0" fill="#F0A6D2" font-size="12" font-weight="600">Florence Pugh</text>
+<text x="3266.0" y="2150.0" fill="#9A968E" font-size="12">Yelena Belova</text>
+<circle cx="3360.0" cy="2625" r="25" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="3360.0" cy="2625" r="18" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="3360.0,2612.7 3370.6,2618.9 3370.6,2631.1 3360.0,2637.3 3349.4,2631.1 3349.4,2618.9"/><path d="M3360.0 2612.7 L3360.0 2637.3 M3349.4 2618.9 L3370.6 2631.1" opacity=".55"/></g>
+<rect x="3261.0" y="2651.0" width="198.1" height="51.0" rx="9" fill="#0B0B0B" fill-opacity="0.92" stroke="#4A4640" stroke-width="1.2"/>
+<text x="3360.0" y="2670.0" fill="#E6E2D9" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.4">MOON KNIGHT</text>
+<text x="3274.0" y="2690.0" fill="#D9A05B" font-size="12" font-weight="600">Oscar Isaac</text>
+<text x="3362.5" y="2690.0" fill="#9A968E" font-size="12">Marc Spector</text>
+<circle cx="3360.0" cy="2265" r="33" fill="none" stroke="#E8503A" stroke-width="6.5"/>
+<circle cx="3360.0" cy="2265" r="25" fill="#111111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="3360.0" cy="2265" r="18" fill="#1A1A1A"/>
+<g stroke="#CFCBC2" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="3360.0,2252.7 3370.6,2258.9 3370.6,2271.1 3360.0,2277.3 3349.4,2271.1 3349.4,2258.9"/><path d="M3360.0 2252.7 L3360.0 2277.3 M3349.4 2258.9 L3370.6 2271.1" opacity=".55"/></g>
+<rect x="3275.0" y="2291.0" width="170.0" height="72.0" rx="9" fill="#0B0B0B" fill-opacity="0.92" stroke="#4A4640" stroke-width="1.2"/>
+<text x="3360.0" y="2310.0" fill="#E6E2D9" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.4">LOVE AND THUNDER</text>
+<text x="3291.4" y="2330.0" fill="#E8503A" font-size="12" font-weight="600">Christian Bale</text>
+<text x="3400.8" y="2330.0" fill="#9A968E" font-size="12">Gorr</text>
+<text x="3294.8" y="2351.0" fill="#B08968" font-size="12" font-weight="600">Russell Crowe</text>
+<text x="3397.3" y="2351.0" fill="#9A968E" font-size="12">Zeus</text>
+<rect x="2219.1" y="961.7" width="216.9" height="58.0" rx="10" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="2327.5" y="981.0" fill="#CFCFCF" font-size="21" text-anchor="middle" font-style="italic">The cowl passes:</text>
+<text x="2327.5" y="1007.5" fill="#CFCFCF" font-size="21" text-anchor="middle" font-style="italic">Bale → Pattinson</text>
+<rect x="2515.8" y="961.7" width="253.4" height="58.0" rx="10" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="2642.5" y="981.0" fill="#CFCFCF" font-size="21" text-anchor="middle" font-style="italic">Damon and Chastain,</text>
+<text x="2642.5" y="1007.5" fill="#CFCFCF" font-size="21" text-anchor="middle" font-style="italic">stranded twice</text>
+<rect x="2346.1" y="1513.2" width="277.8" height="31.5" rx="10" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="2485.0" y="1532.5" fill="#CFCFCF" font-size="21" text-anchor="middle" font-style="italic">Branagh directed Thor</text>
+<rect x="268.5" y="910.7" width="363.0" height="58.0" rx="10" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="450.0" y="930.0" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">Jonathan Nolan’s short story</text>
+<text x="450.0" y="956.5" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">becomes the first thread</text>
+<rect x="896.8" y="890.7" width="326.5" height="58.0" rx="10" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="1060.0" y="910.0" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">Larry Holden carries over</text>
+<text x="1060.0" y="936.5" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">from Memento</text>
+<rect x="1215.0" y="450.7" width="290.0" height="84.4" rx="10" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="1360.0" y="470.0" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">Bale and Caine</text>
+<text x="1360.0" y="496.5" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">reunite one year</text>
+<text x="1360.0" y="522.9" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">before The Dark Knight</text>
+<rect x="1784.6" y="450.7" width="350.9" height="84.4" rx="10" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="1960.0" y="470.0" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">Caine, Murphy, Hardy,</text>
+<text x="1960.0" y="496.5" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">Cotillard and Gordon-Levitt</text>
+<text x="1960.0" y="522.9" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">all recur in Rises</text>
+<rect x="2412.8" y="885.7" width="314.3" height="58.0" rx="10" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="2570.0" y="905.0" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">Damon’s ice planet leads</text>
+<text x="2570.0" y="931.5" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">straight to Mars</text>
+<rect x="2733.3" y="450.7" width="253.4" height="84.4" rx="10" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="2860.0" y="470.0" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">Branagh will direct</text>
+<text x="2860.0" y="496.5" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">no Nolan film — but</text>
+<text x="2860.0" y="522.9" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">he directed Thor</text>
+<rect x="3033.3" y="885.7" width="253.4" height="58.0" rx="10" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="3160.0" y="905.0" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">Pattinson goes from</text>
+<text x="3160.0" y="931.5" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">Neil to the cowl</text>
+<rect x="3290.7" y="476.7" width="338.7" height="58.0" rx="10" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="3460.0" y="496.0" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">Murphy’s sixth Nolan film;</text>
+<text x="3460.0" y="522.5" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">Oldman’s fourth</text>
+<rect x="3619.4" y="895.7" width="241.2" height="58.0" rx="10" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="3740.0" y="915.0" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">Every outer thread</text>
+<text x="3740.0" y="941.5" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">returns here</text>
+<rect x="2856.6" y="1430.7" width="216.9" height="58.0" rx="10" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="2965.0" y="1450.0" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">Jonathan Nolan’s</text>
+<text x="2965.0" y="1476.5" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">second universe</text>
+<rect x="2391.1" y="1800.7" width="277.8" height="58.0" rx="10" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="2530.0" y="1820.0" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">Murphy and Hardy,</text>
+<text x="2530.0" y="1846.5" fill="#C6C2B8" font-size="21" text-anchor="middle" font-style="italic">off the Nolan payroll</text>
+<rect x="108" y="86" width="1010" height="426" rx="26" fill="#0B0B0B" fill-opacity="0.88"/>
+<text x="150" y="196" fill="url(#titleg)" font-size="124" font-weight="800" letter-spacing="-2">THE NOLAN</text>
+<text x="150" y="336" fill="url(#titleg)" font-size="124" font-weight="800" letter-spacing="-2">EQUATION</text>
+<text x="154" y="398" fill="#EDEDED" font-size="29" font-weight="600" letter-spacing="1.2">JOINING THE DOTS OF THE CHRISTOPHER NOLAN</text>
+<text x="154" y="438" fill="#EDEDED" font-size="29" font-weight="600" letter-spacing="1.2">REPERTORY — MEMENTO TO THE ODYSSEY</text>
+<text x="154" y="484" fill="#A8A49B" font-size="20" letter-spacing="2.6">TWENTY-THREE ACTORS. TWELVE FILMS. TWENTY-SIX YEARS.</text>
+<rect x="2490" y="48" width="1400" height="356" rx="30" fill="#0B0B0B" fill-opacity="0.94" stroke="#5A5650" stroke-width="1.5"/>
+<text x="2530" y="92" fill="#EDEDED" font-size="32" font-weight="800" letter-spacing="5">KEY</text>
+<line x1="2530" y1="136" x2="2638" y2="136" stroke="#F5A623" stroke-width="13" stroke-linecap="round"/>
+<text x="2660" y="144" fill="#DCD8CF" font-size="23">Repertory actor — two or more Nolan films</text>
+<line x1="2530" y1="180" x2="2638" y2="180" stroke="#FF7A45" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="1 14"/>
+<text x="2660" y="188" fill="#DCD8CF" font-size="23">Bridge actor — one Nolan film, one thread out</text>
+<line x1="2530" y1="224" x2="2638" y2="224" stroke="#9DB4C0" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="1 11"/>
+<text x="2660" y="232" fill="#DCD8CF" font-size="23">Connector — no Nolan film, links the outer world</text>
+<line x1="2530" y1="268" x2="2638" y2="268" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-dasharray="4 16"/>
+<text x="2660" y="276" fill="#DCD8CF" font-size="23">Jonathan Nolan — story &amp; screenplay</text>
+<line x1="2530" y1="312" x2="2638" y2="312" stroke="#DDDDDD" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="2 13"/>
+<text x="2660" y="320" fill="#DCD8CF" font-size="23">Thematic link, not a shared cast</text>
+<circle cx="2560" cy="364" r="26" fill="#111" stroke="#5A5A55" stroke-width="2"/>
+<circle cx="2560" cy="364" r="32" fill="none" stroke="#F5A623" stroke-width="6.5"/>
+<circle cx="2560" cy="364" r="41" fill="none" stroke="#3DDC84" stroke-width="6.5"/>
+<circle cx="2560" cy="364" r="50" fill="none" stroke="#E8503A" stroke-width="6.5"/>
+<text x="2660" y="350" fill="#DCD8CF" font-size="23">Each ring around a film is one repertory</text>
+<text x="2660" y="380" fill="#DCD8CF" font-size="23">actor in its cast. Count the rings.</text>
+<circle cx="3270" cy="364" r="17" fill="#111" stroke="#5A5A55" stroke-width="2"/>
+<line x1="3270" y1="334" x2="3270" y2="347" stroke="#8A867E" stroke-width="1.6" stroke-dasharray="3 7"/>
+<text x="3320" y="350" fill="#DCD8CF" font-size="23">Marvel films are moons, each on a</text>
+<text x="3320" y="380" fill="#DCD8CF" font-size="23">stem pointing to its release date.</text>
+<rect x="90" y="2914" width="3880" height="222" rx="26" fill="#0B0B0B" fill-opacity="0.94" stroke="#5A5650" stroke-width="1.5"/>
+<text x="128" y="2952" fill="#A8A49B" font-size="20" font-weight="700" letter-spacing="4">THE REPERTORY — ACTORS WITH TWO OR MORE NOLAN FILMS</text>
+<use href="#head" x="142" y="2976" width="34" height="34" fill="#F5A623"/>
+<text x="186" y="2998" fill="#E6E2D9" font-size="21" font-weight="600">Michael Caine</text>
+<text x="186" y="3020" fill="#8E8A82" font-size="17">8 Nolan films</text>
+<use href="#head" x="456" y="2976" width="34" height="34" fill="#3DDC84"/>
+<text x="500" y="2998" fill="#E6E2D9" font-size="21" font-weight="600">Cillian Murphy</text>
+<text x="500" y="3020" fill="#8E8A82" font-size="17">6 Nolan films</text>
+<use href="#head" x="770" y="2976" width="34" height="34" fill="#E8503A"/>
+<text x="814" y="2998" fill="#E6E2D9" font-size="21" font-weight="600">Christian Bale</text>
+<text x="814" y="3020" fill="#8E8A82" font-size="17">4 Nolan films</text>
+<use href="#head" x="1084" y="2976" width="34" height="34" fill="#3E9BE9"/>
+<text x="1128" y="2998" fill="#E6E2D9" font-size="21" font-weight="600">Gary Oldman</text>
+<text x="1128" y="3020" fill="#8E8A82" font-size="17">4 Nolan films</text>
+<use href="#head" x="1398" y="2976" width="34" height="34" fill="#A970E8"/>
+<text x="1442" y="2998" fill="#E6E2D9" font-size="21" font-weight="600">Morgan Freeman</text>
+<text x="1442" y="3020" fill="#8E8A82" font-size="17">3 Nolan films</text>
+<use href="#head" x="1712" y="2976" width="34" height="34" fill="#F2D024"/>
+<text x="1756" y="2998" fill="#E6E2D9" font-size="21" font-weight="600">Tom Hardy</text>
+<text x="1756" y="3020" fill="#8E8A82" font-size="17">3 Nolan films</text>
+<use href="#head" x="2026" y="2976" width="34" height="34" fill="#FF62B0"/>
+<text x="2070" y="2998" fill="#E6E2D9" font-size="21" font-weight="600">Anne Hathaway</text>
+<text x="2070" y="3020" fill="#8E8A82" font-size="17">3 Nolan films</text>
+<use href="#head" x="2340" y="2976" width="34" height="34" fill="#9AA6AD"/>
+<text x="2384" y="2998" fill="#E6E2D9" font-size="21" font-weight="600">Liam Neeson</text>
+<text x="2384" y="3020" fill="#8E8A82" font-size="17">2 Nolan films</text>
+<use href="#head" x="2654" y="2976" width="34" height="34" fill="#FF8A5B"/>
+<text x="2698" y="2998" fill="#E6E2D9" font-size="21" font-weight="600">Ken Watanabe</text>
+<text x="2698" y="3020" fill="#8E8A82" font-size="17">2 Nolan films</text>
+<use href="#head" x="2968" y="2976" width="34" height="34" fill="#5BE3A6"/>
+<text x="3012" y="2998" fill="#E6E2D9" font-size="21" font-weight="600">Joseph Gordon-Levitt</text>
+<text x="3012" y="3020" fill="#8E8A82" font-size="17">2 Nolan films</text>
+<use href="#head" x="3282" y="2976" width="34" height="34" fill="#C2A3FF"/>
+<text x="3326" y="2998" fill="#E6E2D9" font-size="21" font-weight="600">Marion Cotillard</text>
+<text x="3326" y="3020" fill="#8E8A82" font-size="17">2 Nolan films</text>
+<use href="#head" x="3596" y="2976" width="34" height="34" fill="#22D3EE"/>
+<text x="3640" y="2998" fill="#E6E2D9" font-size="21" font-weight="600">Elliot Page</text>
+<text x="3640" y="3020" fill="#8E8A82" font-size="17">2 Nolan films</text>
+<use href="#head" x="142" y="3042" width="34" height="34" fill="#12C2B0"/>
+<text x="186" y="3064" fill="#E6E2D9" font-size="21" font-weight="600">Matt Damon</text>
+<text x="186" y="3086" fill="#8E8A82" font-size="17">2 Nolan films</text>
+<use href="#head" x="456" y="3042" width="34" height="34" fill="#EF7A22"/>
+<text x="500" y="3064" fill="#E6E2D9" font-size="21" font-weight="600">Kenneth Branagh</text>
+<text x="500" y="3086" fill="#8E8A82" font-size="17">2 Nolan films</text>
+<use href="#head" x="770" y="3042" width="34" height="34" fill="#8C93FF"/>
+<text x="814" y="3064" fill="#E6E2D9" font-size="21" font-weight="600">Robert Pattinson</text>
+<text x="814" y="3086" fill="#8E8A82" font-size="17">2 Nolan films</text>
+<use href="#head" x="1084" y="3042" width="34" height="34" fill="#4FD3E0"/>
+<text x="1128" y="3064" fill="#E6E2D9" font-size="21" font-weight="600">Himesh Patel</text>
+<text x="1128" y="3086" fill="#8E8A82" font-size="17">2 Nolan films</text>
+<use href="#head" x="1398" y="3042" width="34" height="34" fill="#D98A80"/>
+<text x="1442" y="3064" fill="#E6E2D9" font-size="21" font-weight="600">Nestor Carbonell</text>
+<text x="1442" y="3086" fill="#8E8A82" font-size="17">2 Nolan films</text>
+<use href="#head" x="1712" y="3042" width="34" height="34" fill="#FFD166"/>
+<text x="1756" y="3064" fill="#E6E2D9" font-size="21" font-weight="600">David Dastmalchian</text>
+<text x="1756" y="3086" fill="#8E8A82" font-size="17">2 Nolan films</text>
+<use href="#head" x="2026" y="3042" width="34" height="34" fill="#9BE35B"/>
+<text x="2070" y="3064" fill="#E6E2D9" font-size="21" font-weight="600">Casey Affleck</text>
+<text x="2070" y="3086" fill="#8E8A82" font-size="17">2 Nolan films</text>
+<use href="#head" x="2340" y="3042" width="34" height="34" fill="#F58CB0"/>
+<text x="2384" y="3064" fill="#E6E2D9" font-size="21" font-weight="600">Matthew Modine</text>
+<text x="2384" y="3086" fill="#8E8A82" font-size="17">2 Nolan films</text>
+<use href="#head" x="2654" y="3042" width="34" height="34" fill="#C7BE58"/>
+<text x="2698" y="3064" fill="#E6E2D9" font-size="21" font-weight="600">Benny Safdie</text>
+<text x="2698" y="3086" fill="#8E8A82" font-size="17">2 Nolan films</text>
+<use href="#head" x="2968" y="3042" width="34" height="34" fill="#7E92FF"/>
+<text x="3012" y="3064" fill="#E6E2D9" font-size="21" font-weight="600">Josh Stewart</text>
+<text x="3012" y="3086" fill="#8E8A82" font-size="17">2 Nolan films</text>
+<use href="#head" x="3282" y="3042" width="34" height="34" fill="#79B4DE"/>
+<text x="3326" y="3064" fill="#E6E2D9" font-size="21" font-weight="600">Larry Holden</text>
+<text x="3326" y="3086" fill="#8E8A82" font-size="17">2 Nolan films</text>
+<text x="3932" y="3116" fill="#8E8A82" font-size="18" text-anchor="end" letter-spacing="2">NOLANVERSE v2.0.0 — ORIGINAL ARTWORK, NO PHOTOGRAPHY REPRODUCED</text>
+</svg>
